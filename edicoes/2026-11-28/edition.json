@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-28",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude Code sabotage: preliminary benchmarking",
+      "en": "Claude Code sabotage: preliminary benchmarking",
+      "score": 0.8157
+    },
+    {
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Farewell",
+      "en": "Farewell",
+      "score": 0.787
+    },
+    {
+      "title": "hollow-445/windows-keyboard-manager",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "en": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "score": 0.7599
+    },
+    {
+      "title": "Claude sabotaging ML research tasks?",
+      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude sabotaging ML research tasks?",
+      "en": "Claude sabotaging ML research tasks?",
+      "score": 0.7803
+    },
+    {
+      "title": "Group chat where your AI talks behind your back",
+      "url": "https://construct22.com/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Group chat where your AI talks behind your back",
+      "en": "Group chat where your AI talks behind your back",
+      "score": 0.7735
+    },
+    {
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 6561 likes e 177012 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 6561 likes e 177012 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-image', com 239 likes e 974 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-image', com 239 likes e 974 downloads.",
+      "score": 0.4723
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Audible removes download option for purchased audiobooks",
+      "en": "Audible removes download option for purchased audiobooks",
+      "score": 0.7683
+    },
+    {
+      "title": "Apple removed my open-source app from EU App Stores after 9 years",
+      "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Apple removed my open-source app from EU App Stores after 9 years",
+      "en": "Apple removed my open-source app from EU App Stores after 9 years",
+      "score": 0.6136
+    },
+    {
+      "title": "Amazon derruba preço do Ryzen 7 8700G em 33%: jogue sem GPU por uma pechincha",
+      "url": "https://canaltech.com.br/hardware/amazon-derruba-preco-do-ryzen-7-8700g-em-33-jogue-sem-gpu-por-uma-pechincha/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Amazon derruba preço do Ryzen 7 8700G em 33%: jogue sem GPU por uma pechinchaMontar um PC gamer sem precisar gastar uma fortuna em placa de vídeo dedicada ficou muito mais fácil hoje. O Processador AMD Ryzen 7 8700G é a opção definitiva para quem quer jogar em Full HD e trabalhar com folga usando apenas o vídeo integrado.\nNormalmente encontrado na casa dos R$ 2.100,00, o chip acaba de receber um corte agressivo na Amazon e sai por R$ 1.399,99 no PIX. Estamos falando de 33% de desconto, uma econ",
+      "en": "Amazon derruba preço do Ryzen 7 8700G em 33%: jogue sem GPU por uma pechinchaMontar um PC gamer sem precisar gastar uma fortuna em placa de vídeo dedicada ficou muito mais fácil hoje. O Processador AMD Ryzen 7 8700G é a opção definitiva para quem quer jogar em Full HD e trabalhar com folga usando apenas o vídeo integrado.\nNormalmente encontrado na casa dos R$ 2.100,00, o chip acaba de receber um corte agressivo na Amazon e sai por R$ 1.399,99 no PIX. Estamos falando de 33% de desconto, uma econ",
+      "score": 0.4483
+    },
+    {
+      "title": "Air Fryer Oven Philco 12L cai de preço e sai em 7x sem juros na Amazon",
+      "url": "https://canaltech.com.br/eletro/air-fryer-oven-philco-12l-cai-de-preco-e-sai-em-7x-sem-juros-na-amazon/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Air Fryer Oven Philco 12L cai de preço e sai em 7x sem juros na AmazonSe a sua cozinha pede mais agilidade sem abrir mão de refeições saborosas para a família toda, a hora de garantir a Air Fryer Oven Philco 12L 1800W (PFR2200P) chegou. O modelo combina a rapidez da fritadeira sem óleo com o espaço de um forno compacto, acabando de vez com o aperto na hora de preparar receitas maiores.\nNormalmente vendida por R$ 399,00, a fritadeira aparece agora na Amazon por R$ 377,30, um desconto de 5,4% que",
+      "en": "Air Fryer Oven Philco 12L cai de preço e sai em 7x sem juros na AmazonSe a sua cozinha pede mais agilidade sem abrir mão de refeições saborosas para a família toda, a hora de garantir a Air Fryer Oven Philco 12L 1800W (PFR2200P) chegou. O modelo combina a rapidez da fritadeira sem óleo com o espaço de um forno compacto, acabando de vez com o aperto na hora de preparar receitas maiores.\nNormalmente vendida por R$ 399,00, a fritadeira aparece agora na Amazon por R$ 377,30, um desconto de 5,4% que",
+      "score": 0.3981
+    },
+    {
+      "title": "Recruiters Are Now Being Hired to Use AI on You",
+      "url": "https://dev.to/mobiusenginejobs/recruiters-are-now-being-hired-to-use-ai-on-you-49pj",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Quick heads up: this is our team's own data at MobiusEngine.AI, not a survey. We read 146K US HR and recruiting job posts and compared March to July 2025 with March to July 2026.\n\nHere's what jumped out.\n\nHR job posts asking for AI tools went from 4% to 13%. That's a big move in one year.\n\nRecruiting posts specifically went from 6% to 15%. When we looked at what they wanted the AI for, it was mostly sourcing, screening or scheduling. So basically the stuff that happens before a human ever talks ",
+      "en": "Quick heads up: this is our team's own data at MobiusEngine.AI, not a survey. We read 146K US HR and recruiting job posts and compared March to July 2025 with March to July 2026.\n\nHere's what jumped out.\n\nHR job posts asking for AI tools went from 4% to 13%. That's a big move in one year.\n\nRecruiting posts specifically went from 6% to 15%. When we looked at what they wanted the AI for, it was mostly sourcing, screening or scheduling. So basically the stuff that happens before a human ever talks ",
+      "score": 0.3495
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "en": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "score": 0.3478
+    },
+    {
+      "title": "45-Year-Old With 22-Year Coding Gap Weighs SWE vs. Analytics and CS50P Amid Tough Junior Hiring and AI Shifts",
+      "url": "https://dev.to/svetlix/45-year-old-with-22-year-coding-gap-weighs-swe-vs-analytics-and-cs50p-amid-tough-junior-hiring-and-40ac",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "The Reality of the 2026 Tech Market for Late-Career Pivoters\n\n\nFor a 45-year-old candidate holding a 2004 Computer Science and Economics degree, early analytical contract experience, healthcare tenure, and seven years in grocery retail, breaking into traditional junior software engineering is an uphill battle. Rather than stemming from a single obstacle, the hiring bottleneck operates through five coupled mechanisms: screening signal decay, AI-induced headcount compression, workflow validation s",
+      "en": "The Reality of the 2026 Tech Market for Late-Career Pivoters\n\n\nFor a 45-year-old candidate holding a 2004 Computer Science and Economics degree, early analytical contract experience, healthcare tenure, and seven years in grocery retail, breaking into traditional junior software engineering is an uphill battle. Rather than stemming from a single obstacle, the hiring bottleneck operates through five coupled mechanisms: screening signal decay, AI-induced headcount compression, workflow validation s",
+      "score": 0.3472
+    },
+    {
+      "title": "Final Round AI alternatives for Indian candidates — with actual INR prices (checked 28 Nov 2026)",
+      "url": "https://dev.to/abhishek_choudhary_f67678/final-round-ai-alternatives-for-indian-candidates-with-actual-inr-prices-checked-28-nov-2026-3lfn",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Disclosure up front: we build one of the tools below (Live Sarthi). Every price here was read on the tool's own official pricing page on 28 November 2026, and each row links its source. Prices change often, check before you pay.\n\nIf you've searched \"AI interview assistant\", you've met Final Round AI and LockedIn AI: polished, but billed in dollars ($25-55 a month, auto-renewing), which is a lot in rupees. Here is what the India-priced field actually looks like, by what kind of buyer you are.\n\nI",
+      "en": "Disclosure up front: we build one of the tools below (Live Sarthi). Every price here was read on the tool's own official pricing page on 28 November 2026, and each row links its source. Prices change often, check before you pay.\n\nIf you've searched \"AI interview assistant\", you've met Final Round AI and LockedIn AI: polished, but billed in dollars ($25-55 a month, auto-renewing), which is a lot in rupees. Here is what the India-priced field actually looks like, by what kind of buyer you are.\n\nI",
+      "score": 0.3471
+    },
+    {
+      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+      "url": "https://arxiv.org/abs/2611.34899v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel-1 imagery, this approach directly addresses the data gravity bottleneck that increasingly constrains operational EO processing, in line with the objectives of the Embed2Scale project. In particular, linear and non-linea",
+      "en": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel-1 imagery, this approach directly addresses the data gravity bottleneck that increasingly constrains operational EO processing, in line with the objectives of the Embed2Scale project. In particular, linear and non-linea",
+      "score": 0.3712
+    },
+    {
+      "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+      "url": "https://arxiv.org/abs/2611.34944v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular video, or on explicit geometry such as warped point clouds or depth, which breaks down under large viewpoint changes. We present AnyCam, a method that represents the camera with an anch",
+      "en": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular video, or on explicit geometry such as warped point clouds or depth, which breaks down under large viewpoint changes. We present AnyCam, a method that represents the camera with an anch",
+      "score": 0.3215
+    },
+    {
+      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "url": "https://arxiv.org/abs/2611.34940v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This proxy disentangles canonical geometry and reflectance attributes, rapidly rasterizing deformed Gaussians into view- and motion-consistent PBR buffers. Conditioned on these buffers, o",
+      "en": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This proxy disentangles canonical geometry and reflectance attributes, rapidly rasterizing deformed Gaussians into view- and motion-consistent PBR buffers. Conditioned on these buffers, o",
+      "score": 0.3214
+    },
+    {
+      "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
+      "url": "https://arxiv.org/abs/2611.34912v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration methods rely mainly on heavy convolutions or full frame attention, and most focus only on decoding, leaving encoding costly for streaming conditional generation and editing. This raises a natural question: Do video VAE encoding and decoding actually require such global spatiotempora",
+      "en": "While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration methods rely mainly on heavy convolutions or full frame attention, and most focus only on decoding, leaving encoding costly for streaming conditional generation and editing. This raises a natural question: Do video VAE encoding and decoding actually require such global spatiotempora",
+      "score": 0.3214
+    },
+    {
+      "title": "Codelab781/windows-clipboard-sync-manager",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "en": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "score": 0.7596
+    },
+    {
+      "title": "quartzdev666/windows-pdf-editor",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "en": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "score": 0.7593
+    },
+    {
+      "title": "Leaf82770/windows-mica-backdrop-customizer",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "en": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "score": 0.7097
+    },
+    {
+      "title": "ProjectLeonida/mandy",
+      "url": "https://github.com/ProjectLeonida/mandy",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "en": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "score": 0.5945
+    }
+  ]
+}
