@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-29",
+  "weekly": true,
+  "range": "23/11 a 29/11",
+  "intro": {
+    "pt": "Os destaques de tecnologia da semana, reunidos em uma edição.",
+    "en": "This week's top tech stories, gathered in one edition."
+  },
+  "credits": "resumo compilado automaticamente por stdout",
+  "items": [
+    {
+      "title": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "LLM agents work for their parent companies, not for you",
+      "en": "LLM agents work for their parent companies, not for you",
+      "score": 0.8418
+    },
+    {
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude Code sabotage: preliminary benchmarking",
+      "en": "Claude Code sabotage: preliminary benchmarking",
+      "score": 0.8157
+    },
+    {
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "AI made self-hosting fun again",
+      "en": "AI made self-hosting fun again",
+      "score": 0.8103
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Silently degrading the model's capabilities is sabotage",
+      "en": "Silently degrading the model's capabilities is sabotage",
+      "score": 0.801
+    },
+    {
+      "title": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 236 likes e 24931 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 236 likes e 24931 downloads.",
+      "score": 0.7946
+    },
+    {
+      "title": "Marvisak/VIctory",
+      "url": "https://github.com/Marvisak/VIctory",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "An attempt at running GTA VI on PC",
+      "en": "An attempt at running GTA VI on PC",
+      "score": 0.7917
+    },
+    {
+      "title": "1Password Security Incident",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "1Password Security Incident",
+      "en": "1Password Security Incident",
+      "score": 0.7906
+    },
+    {
+      "title": "Dario is hyping the dangers so OSS models are illegal and he stays in control",
+      "url": "https://twitter.com/ylecun/status/2124550037912920090",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Dario is hyping the dangers so OSS models are illegal and he stays in control",
+      "en": "Dario is hyping the dangers so OSS models are illegal and he stays in control",
+      "score": 0.7886
+    },
+    {
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Farewell",
+      "en": "Farewell",
+      "score": 0.787
+    },
+    {
+      "title": "Nvidia Reinstates Jensen Huang as CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Nvidia Reinstates Jensen Huang as CEO",
+      "en": "Nvidia Reinstates Jensen Huang as CEO",
+      "score": 0.7844
+    },
+    {
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "The Super Game Agent, the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "en": "The Super Game Agent, the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "score": 0.784
+    },
+    {
+      "title": "Jensen Huang Reinstated as Nvidia CEO",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Jensen Huang Reinstated as Nvidia CEO",
+      "en": "Jensen Huang Reinstated as Nvidia CEO",
+      "score": 0.7807
+    }
+  ]
+}

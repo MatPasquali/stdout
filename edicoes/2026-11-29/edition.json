@@ -1,0 +1,226 @@
+{
+  "date": "2026-11-29",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Silently degrading the model's capabilities is sabotage",
+      "en": "Silently degrading the model's capabilities is sabotage",
+      "score": 0.801
+    },
+    {
+      "title": "Michael Nielsen took down his book on neural nets",
+      "url": "https://neuralnetworksanddeeplearning.com/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Michael Nielsen took down his book on neural nets",
+      "en": "Michael Nielsen took down his book on neural nets",
+      "score": 0.7364
+    },
+    {
+      "title": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "en": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "score": 0.7028
+    },
+    {
+      "title": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1728 likes e 3926671 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1728 likes e 3926671 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "apple/DepthPro2",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'depth-estimation', com 1405 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'depth-estimation', com 1405 likes e 0 downloads.",
+      "score": 0.5361
+    },
+    {
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "en": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "score": 0.3459
+    },
+    {
+      "title": "Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador",
+      "url": "https://olhardigital.com.br/2026/11/29/inteligencia-artificial/escolas-dos-eua-bloqueiam-ia-do-google-e-ameacam-deixar-buscador/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador\nO post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital.",
+      "en": "Entenda o impasse entre distritos escolares dos EUA e o Google sobre o uso de inteligência artificial nas buscas e o risco de troca de buscador\nO post Escolas dos EUA bloqueiam IA do Google e ameaçam deixar buscador apareceu primeiro em Olhar Digital.",
+      "score": 0.2974
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "en": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "score": 0.7363
+    },
+    {
+      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "en": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+      "score": 0.6728
+    },
+    {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+      "en": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+      "score": 0.4985
+    },
+    {
+      "title": "Quanto tempo vai levar para GTA 7 ficar pronto?",
+      "url": "https://canaltech.com.br/games/quando-gta-7-vai-ser-lancado/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Quanto tempo vai levar para GTA 7 ficar pronto?GTA 6 chegou ao PlayStation 5 e XBOX Series em 19 de novembro, após uma espera de mais de 13 anos e um silêncio ensurdecedor da Rockstar Games. Felizmente, já temos uma previsão para o lançamento de GTA 7, ou quase isso.\nOs jogos da produtora costumam ser reconhecidos por seu alto grau de detalhes e nível técnico, que quebram os limites dos consoles, como Red Dead Redemption 2 fez no PlayStation 4.\nO gap até GTA 6, no entanto, foi o maior da série. ",
+      "en": "Quanto tempo vai levar para GTA 7 ficar pronto?GTA 6 chegou ao PlayStation 5 e XBOX Series em 19 de novembro, após uma espera de mais de 13 anos e um silêncio ensurdecedor da Rockstar Games. Felizmente, já temos uma previsão para o lançamento de GTA 7, ou quase isso.\nOs jogos da produtora costumam ser reconhecidos por seu alto grau de detalhes e nível técnico, que quebram os limites dos consoles, como Red Dead Redemption 2 fez no PlayStation 4.\nO gap até GTA 6, no entanto, foi o maior da série. ",
+      "score": 0.3493
+    },
+    {
+      "title": "PMI-CPMAI Exam Study Guide (2026): Why Enterprise AI Projects Stall Before Modeling",
+      "url": "https://dev.to/candicerts/pmi-cpmai-exam-study-guide-2026-why-enterprise-ai-projects-stall-before-modeling-3ikk",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Most enterprise AI and machine learning projects do not fail because the team picked the wrong algorithm. They stall because teams jump straight into model training before validating business value, shared success definitions, and real data readiness.\n\nThat exact failure pattern is at the core of the PMI-CPMAI (Cognitive Project Management for AI) methodology and certification exam.\n\nBelow are three high-frequency scenario traps that catch experienced project managers and engineers off guard, fo",
+      "en": "Most enterprise AI and machine learning projects do not fail because the team picked the wrong algorithm. They stall because teams jump straight into model training before validating business value, shared success definitions, and real data readiness.\n\nThat exact failure pattern is at the core of the PMI-CPMAI (Cognitive Project Management for AI) methodology and certification exam.\n\nBelow are three high-frequency scenario traps that catch experienced project managers and engineers off guard, fo",
+      "score": 0.4469
+    },
+    {
+      "title": "How to Hire Dedicated Rust Developers",
+      "url": "https://dev.to/roman_oliinychenko/how-to-hire-dedicated-rust-developers-28gd",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Originally published on New Wave Devs.\n\nRust keeps climbing out of the hobby niche and into production systems. In the Stack Overflow Developer Survey 2025 it was again the most admired programming language, at 72%, yet only 14.8% of all respondents said they had done extensive work in it over the past year. That gap is the whole hiring problem in one number: plenty of people like Rust, far fewer have shipped and maintained it under real load. This guide explains how to hire dedicated Rust devel",
+      "en": "Originally published on New Wave Devs.\n\nRust keeps climbing out of the hobby niche and into production systems. In the Stack Overflow Developer Survey 2025 it was again the most admired programming language, at 72%, yet only 14.8% of all respondents said they had done extensive work in it over the past year. That gap is the whole hiring problem in one number: plenty of people like Rust, far fewer have shipped and maintained it under real load. This guide explains how to hire dedicated Rust devel",
+      "score": 0.3974
+    },
+    {
+      "title": "I'm a fresher front-end developer looking for my first opportunity 🚀",
+      "url": "https://dev.to/mohsin_alidev_00070c1792/im-a-fresher-front-end-developer-looking-for-my-first-opportunity-cdk",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Hey everyone 👋\n\nI'm Mohsin Ali. I'm a fresher, and I know getting that first opportunity isn't easy. But every developer starts somewhere, and I'm ready to start.\n\nI may not have years of experience yet, but I'm willing to learn, work hard and take responsibility for what I build. I enjoy designing clean, beautiful interfaces and turning them into working websites.\n\n🛠️ What I work with:\nHTML, CSS, JavaScript, React, Tailwind CSS, Redux and TanStack Query\n\n💼 I'm open to:\n✅ Small tasks or big proj",
+      "en": "Hey everyone 👋\n\nI'm Mohsin Ali. I'm a fresher, and I know getting that first opportunity isn't easy. But every developer starts somewhere, and I'm ready to start.\n\nI may not have years of experience yet, but I'm willing to learn, work hard and take responsibility for what I build. I enjoy designing clean, beautiful interfaces and turning them into working websites.\n\n🛠️ What I work with:\nHTML, CSS, JavaScript, React, Tailwind CSS, Redux and TanStack Query\n\n💼 I'm open to:\n✅ Small tasks or big proj",
+      "score": 0.3497
+    },
+    {
+      "title": "How To Build Sticky Products",
+      "url": "https://dev.to/salemevb/how-to-build-sticky-products-2370",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Hi 👋! You are reading one of my free articles - I hope it helps you level up your PM skills. Want to go deeper? My premium subscribers get exclusive frameworks and strategies I don’t share anywhere else - content that has helped hundreds of product managers land better roles and make bigger impact.\n\nReady to accelerate your product career? *Subscribe now** for premium access and join a community of exceptional PMs gaining an edge every week.*\nNow, let’s dive into today’s insights…\n\n\n\n\nMost produ",
+      "en": "Hi 👋! You are reading one of my free articles - I hope it helps you level up your PM skills. Want to go deeper? My premium subscribers get exclusive frameworks and strategies I don’t share anywhere else - content that has helped hundreds of product managers land better roles and make bigger impact.\n\nReady to accelerate your product career? *Subscribe now** for premium access and join a community of exceptional PMs gaining an edge every week.*\nNow, let’s dive into today’s insights…\n\n\n\n\nMost produ",
+      "score": 0.3483
+    },
+    {
+      "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration",
+      "url": "https://arxiv.org/abs/2611.34903v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform sampling often misses task-relevant keyframes, while recent training-free selectors instead pick frames by how well each one matches the question under an image-text alignment (ITA) score. However, we show that ITA signals correspond poorly with the MLLM's true needs: their rankings correlate weakly wit",
+      "en": "Processing long videos with multimodal large language models (MLLMs) is prohibitively expensive, making informative frame selection essential for accurate video understanding. The default uniform sampling often misses task-relevant keyframes, while recent training-free selectors instead pick frames by how well each one matches the question under an image-text alignment (ITA) score. However, we show that ITA signals correspond poorly with the MLLM's true needs: their rankings correlate weakly wit",
+      "score": 0.2777
+    },
+    {
+      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "url": "https://arxiv.org/abs/2611.34942v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit error rates (BERs) under matched conditions but degrade severely on Rayleigh fading with practical f",
+      "en": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit error rates (BERs) under matched conditions but degrade severely on Rayleigh fading with practical f",
+      "score": 0.2279
+    },
+    {
+      "title": "Improving and Expanding Video Editing Capabilities Without Videos",
+      "url": "https://arxiv.org/abs/2611.34941v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural chan",
+      "en": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural chan",
+      "score": 0.2279
+    },
+    {
+      "title": "Can image generation help visual reasoning? An empirical study",
+      "url": "https://arxiv.org/abs/2611.34935v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten tasks. Two unified models, BAGEL and Janus-Pro-7B, each lose accuracy on eight tasks. On VSTAR, addi",
+      "en": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten tasks. Two unified models, BAGEL and Janus-Pro-7B, each lose accuracy on eight tasks. On VSTAR, addi",
+      "score": 0.2279
+    },
+    {
+      "title": "Quill400/windows-image-viewer",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "en": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "score": 0.6872
+    },
+    {
+      "title": "ZigZagBoi1/ScarlettPort",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+      "en": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+      "score": 0.6008
+    },
+    {
+      "title": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "en": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "score": 0.5281
+    }
+  ]
+}
