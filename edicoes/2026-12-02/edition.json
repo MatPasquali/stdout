@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-02",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "en": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "score": 0.8094
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Warren Buffett has died",
+      "en": "Warren Buffett has died",
+      "score": 0.7821
+    },
+    {
+      "title": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "en": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "score": 0.7681
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "en": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "score": 0.6863
+    },
+    {
+      "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'modelo', com 218 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'modelo', com 218 likes e 0 downloads.",
+      "score": 0.6439
+    },
+    {
+      "title": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'modelo', com 1650 likes e 1033077 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'modelo', com 1650 likes e 1033077 downloads.",
+      "score": 0.6
+    },
+    {
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1056 likes e 206 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1056 likes e 206 downloads.",
+      "score": 0.5699
+    },
+    {
+      "title": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Michael Caine has died",
+      "en": "Michael Caine has died",
+      "score": 0.7576
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Advent of Code 2026",
+      "en": "Advent of Code 2026",
+      "score": 0.7084
+    },
+    {
+      "title": "Best Buy putting 4k UHD discs back on store shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Best Buy putting 4k UHD discs back on store shelves",
+      "en": "Best Buy putting 4k UHD discs back on store shelves",
+      "score": 0.6766
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Show HN: I made a tiny live replica of SFO",
+      "en": "Show HN: I made a tiny live replica of SFO",
+      "score": 0.5792
+    },
+    {
+      "title": "Gulf Hiring Report — November 2026: three hotel groups post 17% of the open jobs I track",
+      "url": "https://dev.to/rowharbor/gulf-hiring-report-november-2026-three-hotel-groups-post-17-of-the-open-jobs-i-track-13n9",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "This is the first monthly snapshot of the Gulf job index I maintain. On 30 November 2026 it held 12,645 open jobs from 656 hiring employers. Here are the three findings I found most interesting, then the details and the limits.\n\n\n  \n  \n  Three findings\n\n\n1. Three hotel groups post 17% of all open jobs. Marriott International (996), Accor (743) and IHG Hotels & Resorts (398) add up to 2,137 jobs, or 16.9% of the index. The ten employers with the most listings account for 5,338 jobs, 42.2% of ever",
+      "en": "This is the first monthly snapshot of the Gulf job index I maintain. On 30 November 2026 it held 12,645 open jobs from 656 hiring employers. Here are the three findings I found most interesting, then the details and the limits.\n\n\n  \n  \n  Three findings\n\n\n1. Three hotel groups post 17% of all open jobs. Marriott International (996), Accor (743) and IHG Hotels & Resorts (398) add up to 2,137 jobs, or 16.9% of the index. The ten employers with the most listings account for 5,338 jobs, 42.2% of ever",
+      "score": 0.3499
+    },
+    {
+      "title": "What a 1,000 freelance invoice actually pays you (and what to charge to keep 1,000)",
+      "url": "https://dev.to/pennyhare/what-a-1000-freelance-invoice-actually-pays-you-and-what-to-charge-to-keep-1000-9j9",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "You finish a job and invoice 1,000. How much reaches your bank?\n\nMany freelancers never add it up. Here is one example with made-up numbers. Your platform and bank will have different rates, so use your own.\n\n\n  \n  \n  The example\n\n\n\nInvoice: 1,000.00\nPlatform fee, 20%: 200.00. You are left with 800.00.\nCurrency conversion loss, 2% of the remaining amount: 16.00. You are left with 784.00.\nTransfer or withdrawal fee, flat: 5.00.\n\nYou keep: 779.00, which is 77.9% of the invoice.\n\n\nThe same hour of ",
+      "en": "You finish a job and invoice 1,000. How much reaches your bank?\n\nMany freelancers never add it up. Here is one example with made-up numbers. Your platform and bank will have different rates, so use your own.\n\n\n  \n  \n  The example\n\n\n\nInvoice: 1,000.00\nPlatform fee, 20%: 200.00. You are left with 800.00.\nCurrency conversion loss, 2% of the remaining amount: 16.00. You are left with 784.00.\nTransfer or withdrawal fee, flat: 5.00.\n\nYou keep: 779.00, which is 77.9% of the invoice.\n\n\nThe same hour of ",
+      "score": 0.3496
+    },
+    {
+      "title": "665,000 open jobs on 15,900 career sites: what changed in hiring from November to December 2026",
+      "url": "https://dev.to/gleaneryworks/665000-open-jobs-on-15900-career-sites-what-changed-in-hiring-from-november-to-december-2026-4hjd",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Last month I published what 615,000 open jobs said about hiring in November. This is the second edition, with the same definitions, so the numbers can be compared.\n\nThe setup hasn't changed. Every night a crawler asks each company's applicant tracking system (Greenhouse, Lever, Ashby, SmartRecruiters and Workable) for its open jobs through the public JSON endpoints behind their careers pages. The run on 2 December 2026 returned 664,830 open jobs from 15,931 companies.\n\nOne caveat applies to ever",
+      "en": "Last month I published what 615,000 open jobs said about hiring in November. This is the second edition, with the same definitions, so the numbers can be compared.\n\nThe setup hasn't changed. Every night a crawler asks each company's applicant tracking system (Greenhouse, Lever, Ashby, SmartRecruiters and Workable) for its open jobs through the public JSON endpoints behind their careers pages. The run on 2 December 2026 returned 664,830 open jobs from 15,931 companies.\n\nOne caveat applies to ever",
+      "score": 0.3496
+    },
+    {
+      "title": "Congress passed a giant infrastructure bill",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
+      "en": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data centers - and curb rising utility bills, but […]",
+      "score": 0.3319
+    },
+    {
+      "title": "readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "en": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "score": 0.6649
+    },
+    {
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "en": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "score": 0.644
+    },
+    {
+      "title": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "en": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "score": 0.5737
+    },
+    {
+      "title": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "en": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "score": 0.5729
+    }
+  ]
+}
