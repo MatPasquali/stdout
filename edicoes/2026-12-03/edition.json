@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-03",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents, 3D B-rep modeling engine, CLI, and MCP server",
+      "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents, 3D B-rep modeling engine, CLI, and MCP server",
+      "score": 0.9154
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "NSA advises immediate transition to post-quantum cryptography",
+      "en": "NSA advises immediate transition to post-quantum cryptography",
+      "score": 0.8113
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "score": 0.8066
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Anthropic and OpenAI should release their secret internal models",
+      "en": "Anthropic and OpenAI should release their secret internal models",
+      "score": 0.7979
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-video', com 13834 likes e 3030400 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-video', com 13834 likes e 3030400 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 1104 likes e 962541 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 1104 likes e 962541 downloads.",
+      "score": 0.4675
+    },
+    {
+      "title": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 1835 likes e 10312 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 1835 likes e 10312 downloads.",
+      "score": 0.4441
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "What to Make of the NSA Advisory",
+      "en": "What to Make of the NSA Advisory",
+      "score": 0.7106
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Don't Trust People Who Talk Like This",
+      "en": "Don't Trust People Who Talk Like This",
+      "score": 0.7
+    },
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Cryptopocalypse",
+      "en": "Cryptopocalypse",
+      "score": 0.644
+    },
+    {
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Ty 1.0: Fast Python type checker and language server",
+      "en": "Ty 1.0: Fast Python type checker and language server",
+      "score": 0.6418
+    },
+    {
+      "title": "My AI visibility report said my work is \"mostly self-published\". What that means for anyone with a public footprint",
+      "url": "https://dev.to/daniwish/my-ai-visibility-report-said-my-work-is-mostly-self-published-what-that-means-for-anyone-with-a-590m",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Last week I asked ChatGPT, with live web search, to grade my public footprint. 70 out of 100. The part that stuck was not the total. It was one line.\n\nDisclosure: I co-founded Brandlo, which makes the free check I used. I ran it on myself first.\n\n\n  \n  \n  What the check does\n\n\nYou upload a CV or a LinkedIn profile saved as a PDF. It only uses that to work out which person to look for, because a lot of us share names with strangers. You confirm it found the right one. Then it asks ChatGPT, with w",
+      "en": "Last week I asked ChatGPT, with live web search, to grade my public footprint. 70 out of 100. The part that stuck was not the total. It was one line.\n\nDisclosure: I co-founded Brandlo, which makes the free check I used. I ran it on myself first.\n\n\n  \n  \n  What the check does\n\n\nYou upload a CV or a LinkedIn profile saved as a PDF. It only uses that to work out which person to look for, because a lot of us share names with strangers. You confirm it found the right one. Then it asks ChatGPT, with w",
+      "score": 0.3989
+    },
+    {
+      "title": "How a Clean Conservatory Can Improve Your Home’s Appearance",
+      "url": "https://dev.to/brightwhiteupvccleaning/how-a-clean-conservatory-can-improve-your-homes-appearance-4o60",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "A conservatory can make a valuable difference to the appearance and practicality of a home. It creates an attractive connection between indoor and outdoor spaces, brings in natural light and provides an additional area for relaxing or entertaining. However, because it is exposed to the weather throughout the year, its glass, roof panels, UPVC frames and surrounding details can gradually become covered in dirt and staining.\n\nRain marks, dust, bird droppings, algae and fallen leaves can make even ",
+      "en": "A conservatory can make a valuable difference to the appearance and practicality of a home. It creates an attractive connection between indoor and outdoor spaces, brings in natural light and provides an additional area for relaxing or entertaining. However, because it is exposed to the weather throughout the year, its glass, roof panels, UPVC frames and surrounding details can gradually become covered in dirt and staining.\n\nRain marks, dust, bird droppings, algae and fallen leaves can make even ",
+      "score": 0.3987
+    },
+    {
+      "title": "How Ramp builds with AI",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "The Pragmatic Engineer",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "en": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "score": 0.3632
+    },
+    {
+      "title": "Two reschedules and you're out: the exam booking rules that cost real money",
+      "url": "https://dev.to/exametics/two-reschedules-and-youre-out-the-exam-booking-rules-that-cost-real-money-4ce2",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "You booked the exam. You paid for it. You assume that if life gets in the way you can move it, the way you would move a dentist's appointment.\n\nFor most certification exams that assumption is roughly correct, and for a few of them it is expensively wrong. Amazon will let you move one appointment exactly twice and then stop. Cisco will charge you five hundred dollars to move a lab exam and will not let you cancel it under any circumstances. ISC2 charges fifty dollars to reschedule and a hundred t",
+      "en": "You booked the exam. You paid for it. You assume that if life gets in the way you can move it, the way you would move a dentist's appointment.\n\nFor most certification exams that assumption is roughly correct, and for a few of them it is expensively wrong. Amazon will let you move one appointment exactly twice and then stop. Cisco will charge you five hundred dollars to move a lab exam and will not let you cancel it under any circumstances. ISC2 charges fifty dollars to reschedule and a hundred t",
+      "score": 0.3488
+    },
+    {
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previou",
+      "en": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previou",
+      "score": 0.4669
+    },
+    {
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "url": "https://arxiv.org/abs/2612.04354v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image",
+      "en": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image",
+      "score": 0.4669
+    },
+    {
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.04338v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning ",
+      "en": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning ",
+      "score": 0.4667
+    },
+    {
+      "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+      "url": "https://arxiv.org/abs/2612.04336v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in nat",
+      "en": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or cognitively effortful. This makes it hard to use bounded rationality to analyze human behavior in nat",
+      "score": 0.4667
+    },
+    {
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "en": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "score": 0.7128
+    },
+    {
+      "title": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "en": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "score": 0.6929
+    },
+    {
+      "title": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Truss is a programming language designed for agent-written software",
+      "en": "Truss is a programming language designed for agent-written software",
+      "score": 0.6132
+    },
+    {
+      "title": "antfu/img-auto-parallax",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "en": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "score": 0.5778
+    }
+  ]
+}
