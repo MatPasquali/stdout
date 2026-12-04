@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-04",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Rex is now available to everyone",
+      "en": "Rex is now available to everyone",
+      "score": 0.7887
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "I quit big tech to build with AI",
+      "en": "I quit big tech to build with AI",
+      "score": 0.7846
+    },
+    {
+      "title": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 3939 likes e 12 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 3939 likes e 12 downloads.",
+      "score": 0.7768
+    },
+    {
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1296 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1296 likes e 0 downloads.",
+      "score": 0.7122
+    },
+    {
+      "title": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 499 likes e 6108 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 499 likes e 6108 downloads.",
+      "score": 0.4253
+    },
+    {
+      "title": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 491 likes e 6054 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 491 likes e 6054 downloads.",
+      "score": 0.4244
+    },
+    {
+      "title": "Your coding agents are burying you in pull requests. Now what?",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+      "source": "The Register",
+      "kind": "news",
+      "category": "ia",
+      "pt": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
+      "en": "PARTNER CONTENT: Code review and functional testing need to keep pace with AI coding agents if faster code generation is going to translate to faster releases",
+      "score": 0.3933
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Prelude 9B open European model",
+      "en": "Prelude 9B open European model",
+      "score": 0.7826
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Cloudflare will be fully post-quantum in 2027",
+      "en": "Cloudflare will be fully post-quantum in 2027",
+      "score": 0.7697
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "How far behind are open-weight models?",
+      "en": "How far behind are open-weight models?",
+      "score": 0.7672
+    },
+    {
+      "title": "I wish we’d stop talking about how we’re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "I wish we’d stop talking about how we’re going to cure cancer",
+      "en": "I wish we’d stop talking about how we’re going to cure cancer",
+      "score": 0.7445
+    },
+    {
+      "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+      "source": "The Pragmatic Engineer",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "en": "Also: is it the end of the IDE as a mainstream dev tool? Google bans the account of a dev who just wanted to use Antigravity, and more",
+      "score": 0.3528
+    },
+    {
+      "title": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semana",
+      "url": "https://canaltech.com.br/games/jogos-gratis-fim-de-semana-diablo-4-mouse-pi-for-hire-e-mais/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semanaCom a proximidade das festas de final de ano, os jogos grátis de fim de semana passam a ficar mais generosos e abrem espaço para grandes experiências. Seja no XBOX, seja nos PCs, não vai faltar oportunidade para aproveitar o que puder sem qualquer custo adicional.\nUm dos principais títulos disponíveis é Diablo IV, um dos maiores ARPGs desta geração. Até a próxima terça-feira (8), os jogadores poderão conferir o game por compl",
+      "en": "Diablo 4, MOUSE: P.I. for Hire e mais jogos grátis para o fim de semanaCom a proximidade das festas de final de ano, os jogos grátis de fim de semana passam a ficar mais generosos e abrem espaço para grandes experiências. Seja no XBOX, seja nos PCs, não vai faltar oportunidade para aproveitar o que puder sem qualquer custo adicional.\nUm dos principais títulos disponíveis é Diablo IV, um dos maiores ARPGs desta geração. Até a próxima terça-feira (8), os jogadores poderão conferir o game por compl",
+      "score": 0.3498
+    },
+    {
+      "title": "Where to find startup jobs in 2026: the job boards and sources compared",
+      "url": "https://dev.to/landedjobs/where-to-find-startup-jobs-in-2026-the-job-boards-and-sources-compared-16ef",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "For early-stage startups, start with Y Combinator's Work at a Startup, Wellfound and the monthly Hacker News \"Who is hiring?\" thread. For well-funded later-stage startups, use the VC portfolio boards to find companies, then apply on each company's own Greenhouse or Ashby page, where the posting date and pay range come straight from the employer. LinkedIn has almost everything, which is both why you should keep it open and why it is the hardest place to stand out. We pulled numbers from each sour",
+      "en": "For early-stage startups, start with Y Combinator's Work at a Startup, Wellfound and the monthly Hacker News \"Who is hiring?\" thread. For well-funded later-stage startups, use the VC portfolio boards to find companies, then apply on each company's own Greenhouse or Ashby page, where the posting date and pay range come straight from the employer. LinkedIn has almost everything, which is both why you should keep it open and why it is the hardest place to stand out. We pulled numbers from each sour",
+      "score": 0.3494
+    },
+    {
+      "title": "Netherlands highly skilled migrant visa 2026: which tech companies sponsor, and what they pay",
+      "url": "https://dev.to/landedjobs/netherlands-highly-skilled-migrant-visa-2026-which-tech-companies-sponsor-and-what-they-pay-508c",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Any employer on the IND's public register of recognised sponsors can hire you on a Dutch highly skilled migrant permit, and on 1 December 2026 that register held 13,124 organisations. Booking.com, Adyen, Picnic, Optiver, Databricks, Nebius and Mistral AI are all on it and all had software or data roles open in the Netherlands on 4 December. The legal minimum pay for 2026 is €5,942 gross a month if you are 30 or older, €4,357 under 30, and €3,122 for recent graduates, holiday allowance not includ",
+      "en": "Any employer on the IND's public register of recognised sponsors can hire you on a Dutch highly skilled migrant permit, and on 1 December 2026 that register held 13,124 organisations. Booking.com, Adyen, Picnic, Optiver, Databricks, Nebius and Mistral AI are all on it and all had software or data roles open in the Netherlands on 4 December. The legal minimum pay for 2026 is €5,942 gross a month if you are 30 or older, €4,357 under 30, and €3,122 for recent graduates, holiday allowance not includ",
+      "score": 0.3494
+    },
+    {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "url": "https://arxiv.org/abs/2612.06312v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In part",
+      "en": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In part",
+      "score": 0.4558
+    },
+    {
+      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "url": "https://arxiv.org/abs/2612.06306v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field grad",
+      "en": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field grad",
+      "score": 0.4558
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
+      "en": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
+      "score": 0.4058
+    },
+    {
+      "title": "Learning to Learn Experiential Knowledge",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future",
+      "en": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future",
+      "score": 0.4058
+    },
+    {
+      "title": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "en": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "score": 0.7374
+    },
+    {
+      "title": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Honeypots that hack the hacking agent back",
+      "en": "Honeypots that hack the hacking agent back",
+      "score": 0.6208
+    },
+    {
+      "title": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "去你妈的限速，百度网盘不限速下载！",
+      "en": "去你妈的限速，百度网盘不限速下载！",
+      "score": 0.613
+    },
+    {
+      "title": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Native desktop apps in Rust, rendered on the CPU.",
+      "en": "Native desktop apps in Rust, rendered on the CPU.",
+      "score": 0.5236
+    }
+  ]
+}
