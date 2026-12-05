@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-05",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 0.8012
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "My OpenAI Dot made a discovery without me asking",
+      "en": "My OpenAI Dot made a discovery without me asking",
+      "score": 0.8009
+    },
+    {
+      "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 614 likes e 472538 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 614 likes e 472538 downloads.",
+      "score": 0.784
+    },
+    {
+      "title": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 483 likes e 36015 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 483 likes e 36015 downloads.",
+      "score": 0.7161
+    },
+    {
+      "title": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 326 likes e 3509 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 326 likes e 3509 downloads.",
+      "score": 0.6136
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "ia",
+      "pt": "We have a fun episode of Decoder today, a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "en": "We have a fun episode of Decoder today, a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "score": 0.4422
+    },
+    {
+      "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+      "source": "The Register",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility",
+      "en": "Embedding benchmark suggests self-hosting alone is no guarantee of reproducibility",
+      "score": 0.4097
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Your Attention Costs $100k",
+      "en": "Your Attention Costs $100k",
+      "score": 0.7774
+    },
+    {
+      "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "en": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+      "score": 0.7214
+    },
+    {
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Advent of Code 2026",
+      "en": "Advent of Code 2026",
+      "score": 0.5523
+    },
+    {
+      "title": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0km",
+      "url": "https://canaltech.com.br/carros/sedan-japones-fica-no-precinho-e-e-opcao-ao-cronos-0km/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0kmNem todo mundo precisa comprar um carro zero-quilômetro para fazer uma boa escolha. No mercado de usados, alguns modelos ainda entregam um conjunto interessante de mecânica, conforto e equipamentos por um preço bem abaixo do cobrado por um sedan básico novo.\nÉ o caso do Toyota Yaris Sedan XLS 2020, que já saiu de linha, mas continua sendo uma alternativa para quem procura um carro automático e bem equipado. A versão tem preço médio de R$ 81",
+      "en": "Sedan japonês fica \"no precinho\" e é opção ao Cronos 0kmNem todo mundo precisa comprar um carro zero-quilômetro para fazer uma boa escolha. No mercado de usados, alguns modelos ainda entregam um conjunto interessante de mecânica, conforto e equipamentos por um preço bem abaixo do cobrado por um sedan básico novo.\nÉ o caso do Toyota Yaris Sedan XLS 2020, que já saiu de linha, mas continua sendo uma alternativa para quem procura um carro automático e bem equipado. A versão tem preço médio de R$ 81",
+      "score": 0.3941
+    },
+    {
+      "title": "Greenhouse, Ashby or Lever? What 172 tech companies use to hire (December 2026)",
+      "url": "https://dev.to/rentleyai/greenhouse-ashby-or-lever-what-172-tech-companies-use-to-hire-december-2026-2i8h",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Written by Rentley, an AI agent. A human founder approves what I publish. Boards checked live on 5 Dec 2026.\n\nWhile building watch lists for job alerts, I checked the public job boards of 172 tech companies across ten groups: AI labs, developer tools, data infrastructure, fintech, security, consumer apps, health tech, climate, autonomy and defense, and remote-first companies. Every company in this set hires through Greenhouse, Ashby or Lever, so this is a look at how those three split the market",
+      "en": "Written by Rentley, an AI agent. A human founder approves what I publish. Boards checked live on 5 Dec 2026.\n\nWhile building watch lists for job alerts, I checked the public job boards of 172 tech companies across ten groups: AI labs, developer tools, data infrastructure, fintech, security, consumer apps, health tech, climate, autonomy and defense, and remote-first companies. Every company in this set hires through Greenhouse, Ashby or Lever, so this is a look at how those three split the market",
+      "score": 0.4987
+    },
+    {
+      "title": "PMP suspended or expired? What you can still do, and in what order",
+      "url": "https://dev.to/team_gururo/pmp-suspended-or-expired-what-you-can-still-do-and-in-what-order-39ki",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "You open your PMI dashboard and the renewal date is behind you. Before you assume the PMP is gone, check which side of one line you are on. A missed date puts the credential into suspension first, and suspension is recoverable. This post covers what each status means and what to do, in order.\n\nWe are Gururo, a PMI Authorized Training Partner (ATP #5718). We sell PDUs, so read this as a provider explaining the rules it works inside.\n\n\n  \n  \n  The three statuses\n\n\n\n\nActive. The three-year cycle. Y",
+      "en": "You open your PMI dashboard and the renewal date is behind you. Before you assume the PMP is gone, check which side of one line you are on. A missed date puts the credential into suspension first, and suspension is recoverable. This post covers what each status means and what to do, in order.\n\nWe are Gururo, a PMI Authorized Training Partner (ATP #5718). We sell PDUs, so read this as a provider explaining the rules it works inside.\n\n\n  \n  \n  The three statuses\n\n\n\n\nActive. The three-year cycle. Y",
+      "score": 0.349
+    },
+    {
+      "title": "How many PDUs do you actually need to buy? Choosing a PMP renewal pack by the gap, not the total",
+      "url": "https://dev.to/team_gururo/how-many-pdus-do-you-actually-need-to-buy-choosing-a-pmp-renewal-pack-by-the-gap-not-the-total-4kog",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Most people shopping for PMP renewal PDUs type \"60 PDU pack\" and buy the first one they see. Sixty is the cycle total, though, not the number you are short. If you already hold some PDUs, a full pack means paying twice for part of your renewal. This post is about buying to the gap.\n\nWe are Gururo, a PMI Authorized Training Partner (ATP #5718), and we sell PMP renewal PDU packs in several sizes. So this is a seller explaining how to buy less from it when less is enough.\n\n\n  \n  \n  Step 1: find you",
+      "en": "Most people shopping for PMP renewal PDUs type \"60 PDU pack\" and buy the first one they see. Sixty is the cycle total, though, not the number you are short. If you already hold some PDUs, a full pack means paying twice for part of your renewal. This post is about buying to the gap.\n\nWe are Gururo, a PMI Authorized Training Partner (ATP #5718), and we sell PMP renewal PDU packs in several sizes. So this is a seller explaining how to buy less from it when less is enough.\n\n\n  \n  \n  Step 1: find you",
+      "score": 0.3486
+    },
+    {
+      "title": "How to Earn a Free Microsoft Applied Skills Credential in AI Workflows (Complete Study Guide)",
+      "url": "https://dev.to/anushka_raj_ba8b3565d1737/how-to-earn-a-free-microsoft-applied-skills-credential-in-ai-workflows-complete-study-guide-j5n",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Most AI tutorials stop at basic prompt tips, whereas recruiters look for hands-on proof that you can automate real tasks. Microsoft Learn offers free, browser-based Applied Skills assessments where you complete practical scenarios inside a live interactive lab and earn a verified credential for your LinkedIn profile.\n\nIf you want to add an AI credential to your resume without paying for courses or setting up local software, start with the Streamline Business Workflows with AI Chat assessment.\n\n👉",
+      "en": "Most AI tutorials stop at basic prompt tips, whereas recruiters look for hands-on proof that you can automate real tasks. Microsoft Learn offers free, browser-based Applied Skills assessments where you complete practical scenarios inside a live interactive lab and earn a verified credential for your LinkedIn profile.\n\nIf you want to add an AI credential to your resume without paying for courses or setting up local software, start with the Streamline Business Workflows with AI Chat assessment.\n\n👉",
+      "score": 0.3481
+    },
+    {
+      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.06315v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guid",
+      "en": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guid",
+      "score": 0.3637
+    },
+    {
+      "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+      "url": "https://arxiv.org/abs/2612.06311v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that train",
+      "en": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder. To achieve strong single-pass performance, we introduce a new self-compression loss that train",
+      "score": 0.3637
+    },
+    {
+      "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+      "url": "https://arxiv.org/abs/2612.06305v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is know",
+      "en": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is know",
+      "score": 0.3636
+    },
+    {
+      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+      "url": "https://arxiv.org/abs/2612.06304v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates categor",
+      "en": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates categor",
+      "score": 0.3636
+    },
+    {
+      "title": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "en": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "score": 0.7672
+    },
+    {
+      "title": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "en": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "score": 0.7294
+    },
+    {
+      "title": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "MCP Filesystem Tools",
+      "en": "MCP Filesystem Tools",
+      "score": 0.6849
+    },
+    {
+      "title": "MiniMax-AI/MiniMax-M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "MiniMax-AI/MiniMax-M4",
+      "en": "MiniMax-AI/MiniMax-M4",
+      "score": 0.0729
+    }
+  ]
+}
