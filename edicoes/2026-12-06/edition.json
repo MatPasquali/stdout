@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-06",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 0.8036
+    },
+    {
+      "title": "gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "en": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "score": 0.7425
+    },
+    {
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "en": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "score": 0.7386
+    },
+    {
+      "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 332 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 332 likes e 0 downloads.",
+      "score": 0.6556
+    },
+    {
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 4010 likes e 350195 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 4010 likes e 350195 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "ia",
+      "pt": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "en": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "score": 0.409
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "ia",
+      "pt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "en": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "score": 0.3997
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Google Play Integrity locks out alternative operating systems",
+      "en": "Google Play Integrity locks out alternative operating systems",
+      "score": 0.7104
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "en": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "score": 0.4133
+    },
+    {
+      "title": "Música em qualquer lugar: caixas de som Bluetooth portáteis em promoção na Amazon",
+      "url": "https://olhardigital.com.br/2026/12/06/reviews/musica-em-qualquer-lugar-caixas-de-som-bluetooth-portateis-em-promocao-na-amazon/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Se você está em busca de uma caixa de som Bluetooth para levar a trilha sonora para qualquer lugar, a Amazon reúne boas opções com resistência à água, autonomia de bateria generosa e conectividade prática. Reunimos três modelos que valem atenção para quem quer som de qualidade sem abrir mão da portabilidade. Caixa de Som […]\nO post Música em qualquer lugar: caixas de som Bluetooth portáteis em promoção na Amazon apareceu primeiro em Olhar Digital.",
+      "en": "Se você está em busca de uma caixa de som Bluetooth para levar a trilha sonora para qualquer lugar, a Amazon reúne boas opções com resistência à água, autonomia de bateria generosa e conectividade prática. Reunimos três modelos que valem atenção para quem quer som de qualidade sem abrir mão da portabilidade. Caixa de Som […]\nO post Música em qualquer lugar: caixas de som Bluetooth portáteis em promoção na Amazon apareceu primeiro em Olhar Digital.",
+      "score": 0.3982
+    },
+    {
+      "title": "Fones Bluetooth com ótimo custo-benefício em oferta na Amazon agora",
+      "url": "https://olhardigital.com.br/2026/12/06/reviews/fones-bluetooth-com-otimo-custo-beneficio-em-oferta-na-amazon-agora/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Se você estava esperando uma boa oportunidade para trocar aquele fone velho ou presentear alguém, o momento é agora. A Amazon está com uma seleção interessante de fones Bluetooth sem fio em oferta, com opções para diferentes perfis, de quem quer algo simples e funcional a quem busca recursos mais completos. Reunimos três modelos […]\nO post Fones Bluetooth com ótimo custo-benefício em oferta na Amazon agora apareceu primeiro em Olhar Digital.",
+      "en": "Se você estava esperando uma boa oportunidade para trocar aquele fone velho ou presentear alguém, o momento é agora. A Amazon está com uma seleção interessante de fones Bluetooth sem fio em oferta, com opções para diferentes perfis, de quem quer algo simples e funcional a quem busca recursos mais completos. Reunimos três modelos […]\nO post Fones Bluetooth com ótimo custo-benefício em oferta na Amazon agora apareceu primeiro em Olhar Digital.",
+      "score": 0.3974
+    },
+    {
+      "title": "How I Would Learn Coding in 2027 (If I Had to Start From Zero)",
+      "url": "https://dev.to/hanzladev/how-i-would-learn-coding-in-2027-if-i-had-to-start-from-zero-3n1m",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "AI can write a full app in minutes. So is learning to code in 2027 a waste of time?\n\nNo. But the way you learn it has to change.\n\nI just published a 12-minute roadmap video where I share the exact path I would follow if I had to start from zero in 2027, after 10+ years as a software engineer:\n\n\nWhich language to pick first (and why it barely matters)\nThe 5 coding mistakes to avoid\nVibe coding vs real engineering\nAI agents, MCP, RAG and orchestration\nProduction engineering, security and testing\nH",
+      "en": "AI can write a full app in minutes. So is learning to code in 2027 a waste of time?\n\nNo. But the way you learn it has to change.\n\nI just published a 12-minute roadmap video where I share the exact path I would follow if I had to start from zero in 2027, after 10+ years as a software engineer:\n\n\nWhich language to pick first (and why it barely matters)\nThe 5 coding mistakes to avoid\nVibe coding vs real engineering\nAI agents, MCP, RAG and orchestration\nProduction engineering, security and testing\nH",
+      "score": 0.4493
+    },
+    {
+      "title": "Job Hunting in January 2027? 8 Mac Tools I'd Set Up This Month for Resumes, Cover Letters and Follow-Ups",
+      "url": "https://dev.to/jeff_feldman_7ab3898/job-hunting-in-january-2027-8-mac-tools-id-set-up-this-month-for-resumes-cover-letters-and-2g73",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "January is when a lot of developer job searches start, and the code part is rarely what slows them down. It's the resume bullet you rewrite six times, the cover letter that opens with \"I am writing to apply,\" and the follow-up email you never send.\n\nThese are the tools I'd set up on a Mac this month, before the first application goes out. Grouped by the part of the search they help with.\n\n\n  \n  \n  The resume\n\n\n\n  \n  \n  1. Reactive Resume\n\n\nReactive Resume\n\nA free, open source resume builder. Pic",
+      "en": "January is when a lot of developer job searches start, and the code part is rarely what slows them down. It's the resume bullet you rewrite six times, the cover letter that opens with \"I am writing to apply,\" and the follow-up email you never send.\n\nThese are the tools I'd set up on a Mac this month, before the first application goes out. Grouped by the part of the search they help with.\n\n\n  \n  \n  The resume\n\n\n\n  \n  \n  1. Reactive Resume\n\n\nReactive Resume\n\nA free, open source resume builder. Pic",
+      "score": 0.3999
+    },
+    {
+      "title": "Full-Stack Is Not Enough Anymore. Meet the \"All-Stack\" Developer 👀",
+      "url": "https://dev.to/taufiqul7756/full-stack-is-not-enough-anymore-meet-the-all-stack-developer-ep5",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "I recently saw a post from a software company, and it made me stop scrolling.\n\nThey introduced a new role: the All-stack developer.\n\nNot full-stack. All-stack.\n\n\n  \n  \n  What does an all-stack developer do?\n\n\nOne developer who handles:\n\n\nBackend\nDatabase design\nInfrastructure\nFrontend\nSecurity audit\nQA\nClient communication\nSometimes even market research\n\n\nAnd the role is language and framework agnostic. Whatever the project needs, you build in it.\n\n\n\n\n  \n  \n  \"That's impossible for one person\"\n\n",
+      "en": "I recently saw a post from a software company, and it made me stop scrolling.\n\nThey introduced a new role: the All-stack developer.\n\nNot full-stack. All-stack.\n\n\n  \n  \n  What does an all-stack developer do?\n\n\nOne developer who handles:\n\n\nBackend\nDatabase design\nInfrastructure\nFrontend\nSecurity audit\nQA\nClient communication\nSometimes even market research\n\n\nAnd the role is language and framework agnostic. Whatever the project needs, you build in it.\n\n\n\n\n  \n  \n  \"That's impossible for one person\"\n\n",
+      "score": 0.3992
+    },
+    {
+      "title": "\"Screamers\" Warned us About LLMs",
+      "url": "https://dev.to/madmartian/screamers-warned-us-about-llms-3dci",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Today I'm screaming about LLMs and a movie based on a short story by Philip K. Dick (1953), Second Variety.  I just finished watching it for the first time.  I found it very good; some will take umbrage at that, but for an old film I was impressed, and the stop-motion piqued my interest.  I find it interesting they opted for that instead of CGI, which was becoming mainstream back then, and the stop-motion struck me as a tiny act of rebellion toward the prevailing winds of the time.  They clearly",
+      "en": "Today I'm screaming about LLMs and a movie based on a short story by Philip K. Dick (1953), Second Variety.  I just finished watching it for the first time.  I found it very good; some will take umbrage at that, but for an old film I was impressed, and the stop-motion piqued my interest.  I find it interesting they opted for that instead of CGI, which was becoming mainstream back then, and the stop-motion struck me as a tiny act of rebellion toward the prevailing winds of the time.  They clearly",
+      "score": 0.3988
+    },
+    {
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "url": "https://arxiv.org/abs/2612.06298v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our know",
+      "en": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our know",
+      "score": 0.3207
+    },
+    {
+      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+      "url": "https://arxiv.org/abs/2612.06297v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natu",
+      "en": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natu",
+      "score": 0.3207
+    },
+    {
+      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+      "url": "https://arxiv.org/abs/2612.06320v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and illumination robustness; however, visual-only modalities remain inherently vulnerable to occluded or out-of-frame body parts. Conversely, inertial measurement units (IMUs) provide motion c",
+      "en": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and illumination robustness; however, visual-only modalities remain inherently vulnerable to occluded or out-of-frame body parts. Conversely, inertial measurement units (IMUs) provide motion c",
+      "score": 0.2708
+    },
+    {
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framewo",
+      "en": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framewo",
+      "score": 0.2708
+    },
+    {
+      "title": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Making things with agents.",
+      "en": "Making things with agents.",
+      "score": 0.5031
+    },
+    {
+      "title": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "EchoStretch/kstuff-ng",
+      "en": "EchoStretch/kstuff-ng",
+      "score": 0.0428
+    }
+  ]
+}
