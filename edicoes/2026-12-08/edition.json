@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-08",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Making open-source models reliable research assistants for mathematicians",
+      "en": "Making open-source models reliable research assistants for mathematicians",
+      "score": 0.8837
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "LLM UI smells and how to avoid them",
+      "en": "LLM UI smells and how to avoid them",
+      "score": 0.7876
+    },
+    {
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents, 3D B-rep modeling engine, CLI, and MCP server",
+      "en": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents, 3D B-rep modeling engine, CLI, and MCP server",
+      "score": 0.7243
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Intellectual Debt After Generative AI",
+      "en": "Intellectual Debt After Generative AI",
+      "score": 0.6622
+    },
+    {
+      "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'modelo', com 323 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'modelo', com 323 likes e 0 downloads.",
+      "score": 0.64
+    },
+    {
+      "title": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 982 likes e 16940 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 982 likes e 16940 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'any-to-any', com 417 likes e 5849 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'any-to-any', com 417 likes e 5849 downloads.",
+      "score": 0.5057
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "The bitter lesson for agent memory",
+      "en": "The bitter lesson for agent memory",
+      "score": 0.7313
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "en": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "score": 0.722
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "California to require businesses to provide customers with human support",
+      "en": "California to require businesses to provide customers with human support",
+      "score": 0.6552
+    },
+    {
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "industria",
+      "pt": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "en": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "score": 0.3952
+    },
+    {
+      "title": "Build a Job Postings Feed from Public ATS Job Board APIs",
+      "url": "https://dev.to/publicjobfeeds/build-a-job-postings-feed-from-public-ats-job-board-apis-52ll",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Many companies publish their open roles through an applicant tracking system (ATS) such as Greenhouse, Lever, or Ashby. Those systems also expose a public job-board API or feed, the same data their careers pages already show. You can build a job-alert feed, a hiring tracker, or a research dataset from that data without logging in, without an ATS API key, and without scraping HTML.\n\nThis tutorial walks through seven of those public endpoints, checks them with curl, and then assembles a small Pyt",
+      "en": "Many companies publish their open roles through an applicant tracking system (ATS) such as Greenhouse, Lever, or Ashby. Those systems also expose a public job-board API or feed, the same data their careers pages already show. You can build a job-alert feed, a hiring tracker, or a research dataset from that data without logging in, without an ATS API key, and without scraping HTML.\n\nThis tutorial walks through seven of those public endpoints, checks them with curl, and then assembles a small Pyt",
+      "score": 0.3979
+    },
+    {
+      "title": "How to Monetize a Technical Blog in 2026: Beyond Dead Banner Ads",
+      "url": "https://dev.to/syncore/how-to-monetize-a-technical-blog-in-2026-beyond-dead-banner-ads-159m",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "4 min read · 757 words\n\n\nIf your monetization plan still relies on generic display networks, your revenue is probably hovering near zero. In 2026, browser-level privacy defaults, ad blockers, and technical audience skepticism have rendered traditional display ads virtually obsolete for developer blogs.\n\nMonetizing technical content today requires delivering tangible, contextual utility. Readers won't pay for generic summaries, but they will support platforms that save them engineering hours or o",
+      "en": "4 min read · 757 words\n\n\nIf your monetization plan still relies on generic display networks, your revenue is probably hovering near zero. In 2026, browser-level privacy defaults, ad blockers, and technical audience skepticism have rendered traditional display ads virtually obsolete for developer blogs.\n\nMonetizing technical content today requires delivering tangible, contextual utility. Readers won't pay for generic summaries, but they will support platforms that save them engineering hours or o",
+      "score": 0.3976
+    },
+    {
+      "title": "I Let an AI Assistant Handle Half of My Job Hunt. Here's What I Kept for Myself.",
+      "url": "https://dev.to/growthnote/i-let-an-ai-assistant-handle-half-of-my-job-hunt-heres-what-i-kept-for-myself-142m",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Job hunting doesn't break you on the writing. It breaks you on the sorting: finding postings that fit, checking deadlines, triaging recruiter mail, and keeping interviews from colliding in the calendar. None of it is hard, and together it eats a day.\n\nOver the past few weeks I handed that sorting to an AI assistant (Pickle) and kept the deciding. Notes on what worked, in case you're about to do the same.\n\n\n  \n  \n  1. Filtering postings is a rules problem, not a search problem\n\n\n\"Find me jobs\" gi",
+      "en": "Job hunting doesn't break you on the writing. It breaks you on the sorting: finding postings that fit, checking deadlines, triaging recruiter mail, and keeping interviews from colliding in the calendar. None of it is hard, and together it eats a day.\n\nOver the past few weeks I handed that sorting to an AI assistant (Pickle) and kept the deciding. Notes on what worked, in case you're about to do the same.\n\n\n  \n  \n  1. Filtering postings is a rules problem, not a search problem\n\n\n\"Find me jobs\" gi",
+      "score": 0.3488
+    },
+    {
+      "title": "Unpopular Opinion: \"Hey, Quick Question?\" Is a Bug. 8 Hot Takes on Developer Slack Messages (2026)",
+      "url": "https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-hey-quick-question-is-a-bug-8-hot-takes-on-developer-slack-messages-2026-5dik",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "\"Hey, quick question?\" Then nothing. Now someone has to stop what they're doing, reply \"sure, what's up?\", and wait for the actual question.\n\nFor a lot of us, Slack is where most of our daily writing happens, and almost nobody treats it like real writing. Here are 8 opinions about developer Slack messages that I expect some of you to disagree with, each paired with the Mac tool I'd use to fix it.\n\n\n  \n  \n  1. \"Hey, quick question?\" on its own is a bug\n\n\nRaycast Snippets\n\nA greeting with no quest",
+      "en": "\"Hey, quick question?\" Then nothing. Now someone has to stop what they're doing, reply \"sure, what's up?\", and wait for the actual question.\n\nFor a lot of us, Slack is where most of our daily writing happens, and almost nobody treats it like real writing. Here are 8 opinions about developer Slack messages that I expect some of you to disagree with, each paired with the Mac tool I'd use to fix it.\n\n\n  \n  \n  1. \"Hey, quick question?\" on its own is a bug\n\n\nRaycast Snippets\n\nA greeting with no quest",
+      "score": 0.3479
+    },
+    {
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.07985v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inducti",
+      "en": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inducti",
+      "score": 0.3615
+    },
+    {
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "url": "https://arxiv.org/abs/2612.07984v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinat",
+      "en": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinat",
+      "score": 0.3615
+    },
+    {
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "url": "https://arxiv.org/abs/2612.07981v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded s",
+      "en": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded s",
+      "score": 0.3615
+    },
+    {
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "https://arxiv.org/abs/2612.07980v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
+      "en": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
+      "score": 0.3615
+    },
+    {
+      "title": "larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "en": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "score": 0.6738
+    },
+    {
+      "title": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Game-Anything: Play Games. Learn Anything",
+      "en": "Game-Anything: Play Games. Learn Anything",
+      "score": 0.6335
+    },
+    {
+      "title": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "en": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "score": 0.6291
+    },
+    {
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "en": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "score": 0.6103
+    }
+  ]
+}
