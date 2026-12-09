@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-09",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "en": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "score": 0.7854
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Security Update Regarding HashiCorp CI Systems",
+      "en": "Security Update Regarding HashiCorp CI Systems",
+      "score": 0.7836
+    },
+    {
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Tell HN: Ten years ago I asked HN for help",
+      "en": "Tell HN: Ten years ago I asked HN for help",
+      "score": 0.7695
+    },
+    {
+      "title": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'automatic-speech-recognition', com 476 likes e 3334 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'automatic-speech-recognition', com 476 likes e 3334 downloads.",
+      "score": 0.6627
+    },
+    {
+      "title": "GensPI/Vidu-S3",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-video', com 311 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-video', com 311 likes e 0 downloads.",
+      "score": 0.5241
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "en": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "score": 0.4931
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "en": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "score": 0.446
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "en": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "score": 0.7588
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "en": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "score": 0.7554
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Nano Banana 3",
+      "en": "Nano Banana 3",
+      "score": 0.7474
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Thank You HN: Six Years of Mathematics",
+      "en": "Thank You HN: Six Years of Mathematics",
+      "score": 0.7365
+    },
+    {
+      "title": "My First Prompt",
+      "url": "https://dev.to/salparvez/my-first-prompt-460a",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "My first prompt to any AI asked Grok how to integrate my mind with its own. It answered with hardware. The real answer was copying, and it needs grounding.\n\nOriginally published at mlsystemsri.com.\n\n\n  \n  \n  The first prompt\n\n\nOn November 26, 2025, I typed my first prompt into an AI. I had never used one before. I opened xAI's Grok on my phone and asked it this:\n\n\"How does your neural network function and whats the best way to integrate my conscious with yours without spiraling too fast?\"\n\nI wro",
+      "en": "My first prompt to any AI asked Grok how to integrate my mind with its own. It answered with hardware. The real answer was copying, and it needs grounding.\n\nOriginally published at mlsystemsri.com.\n\n\n  \n  \n  The first prompt\n\n\nOn November 26, 2025, I typed my first prompt into an AI. I had never used one before. I opened xAI's Grok on my phone and asked it this:\n\n\"How does your neural network function and whats the best way to integrate my conscious with yours without spiraling too fast?\"\n\nI wro",
+      "score": 0.399
+    },
+    {
+      "title": "I don't write code. Here is how I build a learning platform with two AI agents",
+      "url": "https://dev.to/sargis_mesropyan_c9e3bc1e/i-dont-write-code-here-is-how-i-build-a-learning-platform-with-two-ai-agents-2md",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "For ten years I worked as a tiler in Stepanavan, a small town in northern Armenia. I never wrote a line of code. Today I run Samevia, a free learning platform that starts from real job listings: you pick a profession, see the skills employers ask for, and learn each one through short lessons, a practice task and a test, in your own language.\n\nI still don't write code. Two AI agents do. This is how that works, what broke, and the rules that keep it honest.\n\n\n  \n  \n  Why I started\n\n\nThe problem I ",
+      "en": "For ten years I worked as a tiler in Stepanavan, a small town in northern Armenia. I never wrote a line of code. Today I run Samevia, a free learning platform that starts from real job listings: you pick a profession, see the skills employers ask for, and learn each one through short lessons, a practice task and a test, in your own language.\n\nI still don't write code. Two AI agents do. This is how that works, what broke, and the rules that keep it honest.\n\n\n  \n  \n  Why I started\n\n\nThe problem I ",
+      "score": 0.3979
+    },
+    {
+      "title": "You're doing the lead's job, and the title never came",
+      "url": "https://dev.to/parsajiravand/youre-doing-the-leads-job-and-the-title-never-came-f47",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "👋 I'm Parsa Jiravand, I work in IT, and this is Best Practice. One article every day, one soft-skills episode every week. It all lives at bestpractic.org, come join us.\n\n\n\n  \n  \n  The moment\n\n\nIt's a Tuesday and someone two teams over DMs you instead of your manager, because that's just who you ask now. Later that day your manager says \"yeah, run that by them\" in standup, nodding at you, and nobody blinks. Your actual title still says the same four words it said a year ago. Nobody decided this",
+      "en": "👋 I'm Parsa Jiravand, I work in IT, and this is Best Practice. One article every day, one soft-skills episode every week. It all lives at bestpractic.org, come join us.\n\n\n\n  \n  \n  The moment\n\n\nIt's a Tuesday and someone two teams over DMs you instead of your manager, because that's just who you ask now. Later that day your manager says \"yeah, run that by them\" in standup, nodding at you, and nobody blinks. Your actual title still says the same four words it said a year ago. Nobody decided this",
+      "score": 0.3484
+    },
+    {
+      "title": "A remote jobs API: one de-duplicated JSON feed with salaries",
+      "url": "https://dev.to/cybermax/a-remote-jobs-api-one-de-duplicated-json-feed-with-salaries-2gl7",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Remote OK and Jobicy both publish public job APIs, in different shapes and with salaries as raw text. Here is how to merge them into one clean feed with normalised salaries and filters, for a job board, a newsletter or your own daily alert.\n\n\n  \n  \n  Short answer\n\n\nRemote OK and Jobicy both publish public job APIs, but in different shapes with salaries as raw text. Yonderlist on Apify calls both, normalises each job (title, company, where it is open to, salary range with currency and period, typ",
+      "en": "Remote OK and Jobicy both publish public job APIs, in different shapes and with salaries as raw text. Here is how to merge them into one clean feed with normalised salaries and filters, for a job board, a newsletter or your own daily alert.\n\n\n  \n  \n  Short answer\n\n\nRemote OK and Jobicy both publish public job APIs, but in different shapes with salaries as raw text. Yonderlist on Apify calls both, normalises each job (title, company, where it is open to, salary range with currency and period, typ",
+      "score": 0.3479
+    },
+    {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "url": "https://arxiv.org/abs/2612.11712v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri",
+      "en": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri",
+      "score": 0.4458
+    },
+    {
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "url": "https://arxiv.org/abs/2612.11702v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with",
+      "en": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with",
+      "score": 0.4457
+    },
+    {
+      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+      "url": "https://arxiv.org/abs/2612.11688v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
+      "en": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy'",
+      "score": 0.4456
+    },
+    {
+      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+      "url": "https://arxiv.org/abs/2612.11687v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
+      "en": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a det",
+      "score": 0.4456
+    },
+    {
+      "title": "shengshu-ai/Vidu-S3",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "en": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "score": 0.7692
+    },
+    {
+      "title": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "en": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "score": 0.6349
+    },
+    {
+      "title": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "An Agent Skill for making pixel art games and animations",
+      "en": "An Agent Skill for making pixel art games and animations",
+      "score": 0.6224
+    },
+    {
+      "title": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "📚 《从零开始设计智能体》",
+      "en": "📚 《从零开始设计智能体》",
+      "score": 0.6076
+    }
+  ]
+}
