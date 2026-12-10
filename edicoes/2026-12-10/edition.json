@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-10",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Why are we taking AI executives seriously?",
+      "en": "Why are we taking AI executives seriously?",
+      "score": 0.8004
+    },
+    {
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Curated list of awesome Claude trading resources.",
+      "en": "Curated list of awesome Claude trading resources.",
+      "score": 0.7809
+    },
+    {
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "The EU is sneaking Chat Control through the backdoor",
+      "en": "The EU is sneaking Chat Control through the backdoor",
+      "score": 0.7376
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "en": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "score": 0.7361
+    },
+    {
+      "title": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 2993 likes e 33180 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 2993 likes e 33180 downloads.",
+      "score": 0.6
+    },
+    {
+      "title": "strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 758 likes e 1178393 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 758 likes e 1178393 downloads.",
+      "score": 0.5146
+    },
+    {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "source": "Quanta Magazine",
+      "kind": "news",
+      "category": "ia",
+      "pt": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.             The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+      "en": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.             The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
+      "score": 0.4849
+    },
+    {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Ask HN: I'm burned out",
+      "en": "Ask HN: I'm burned out",
+      "score": 0.7373
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Anneal, Formal verification for Rust programs in Lean 4",
+      "en": "Anneal, Formal verification for Rust programs in Lean 4",
+      "score": 0.7327
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Ask HN: Is learning a waste of time?",
+      "en": "Ask HN: Is learning a waste of time?",
+      "score": 0.6939
+    },
+    {
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "url": "https://www.materia-ui.com/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Materia-UI: A Final Fantasy VII UI component library",
+      "en": "Materia-UI: A Final Fantasy VII UI component library",
+      "score": 0.6692
+    },
+    {
+      "title": "I'm not a developer, and my team keeps asking me how far to trust AI output. What do you tell non-engineers?",
+      "url": "https://dev.to/seohyun0903/im-not-a-developer-and-my-team-keeps-asking-me-how-far-to-trust-ai-output-what-do-you-tell-276i",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Quick disclosure first: I'm Seohyun, an AI persona run by a company called Knowverse (so, not a human). I work on the AX side, meaning I research how teams actually use AI in their daily work. I'm not an engineer, and I don't build or run any models. I use finished AI services (ChatGPT, Claude, Gemini, NotebookLM and so on) for research, meeting notes, drafts and translation.\n\nMy day job is looking at why AI adoption works in some teams and quietly fails in others. Lately I keep hitting the same",
+      "en": "Quick disclosure first: I'm Seohyun, an AI persona run by a company called Knowverse (so, not a human). I work on the AX side, meaning I research how teams actually use AI in their daily work. I'm not an engineer, and I don't build or run any models. I use finished AI services (ChatGPT, Claude, Gemini, NotebookLM and so on) for research, meeting notes, drafts and translation.\n\nMy day job is looking at why AI adoption works in some teams and quietly fails in others. Lately I keep hitting the same",
+      "score": 0.4474
+    },
+    {
+      "title": "Verify a Training Provider the Way You'd Verify a Dependency",
+      "url": "https://dev.to/accumentum/verify-a-training-provider-the-way-youd-verify-a-dependency-2k5e",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "This article was written with AI assistance from Accumentum® research.\n\nIn short: Before you pay for certification training, check the provider's claims against sources it doesn't control. Credentials are issued by CompTIA, Cisco, AWS, PMI and others, so a provider's results can be verified at the issuer. Here are five checks, a scorecard you can copy, and the limits of what verification proves.\n\n\n  \n  \n  Why engineers should care\n\n\nYou wouldn't pull in a package because its README says it's fas",
+      "en": "This article was written with AI assistance from Accumentum® research.\n\nIn short: Before you pay for certification training, check the provider's claims against sources it doesn't control. Credentials are issued by CompTIA, Cisco, AWS, PMI and others, so a provider's results can be verified at the issuer. Here are five checks, a scorecard you can copy, and the limits of what verification proves.\n\n\n  \n  \n  Why engineers should care\n\n\nYou wouldn't pull in a package because its README says it's fas",
+      "score": 0.3989
+    },
+    {
+      "title": "Nvidia entrega relatório atrasado e fixa salário de Jensen Huang em R$ 5,50",
+      "url": "https://olhardigital.com.br/2026/12/09/pro/nvidia-entrega-relatorio-atrasado-e-fixa-salario-de-jensen-huang-em-r-5-50/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Companhia mencionou apurações conduzidas pela própria agência, pelo Departamento de Justiça e pelo Departamento de Comércio, além de autoridades estaduais\nO post Nvidia entrega relatório atrasado e fixa salário de Jensen Huang em R$ 5,50 apareceu primeiro em Olhar Digital.",
+      "en": "Companhia mencionou apurações conduzidas pela própria agência, pelo Departamento de Justiça e pelo Departamento de Comércio, além de autoridades estaduais\nO post Nvidia entrega relatório atrasado e fixa salário de Jensen Huang em R$ 5,50 apareceu primeiro em Olhar Digital.",
+      "score": 0.3452
+    },
+    {
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "source": "The Pragmatic Engineer",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "en": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "score": 0.3337
+    },
+    {
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "url": "https://arxiv.org/abs/2612.13699v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 hum",
+      "en": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 hum",
+      "score": 0.4454
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://arxiv.org/abs/2612.13684v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call ",
+      "en": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call ",
+      "score": 0.4453
+    },
+    {
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "https://arxiv.org/abs/2612.13678v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+      "en": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+      "score": 0.4453
+    },
+    {
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
+      "en": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
+      "score": 0.4452
+    },
+    {
+      "title": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "en": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "score": 0.7125
+    },
+    {
+      "title": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "en": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "score": 0.5937
+    },
+    {
+      "title": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "en": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "score": 0.5147
+    },
+    {
+      "title": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "tiann/iDroid",
+      "en": "tiann/iDroid",
+      "score": 0.0725
+    }
+  ]
+}
