@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-15",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "philschmidd/veyra-wallet",
+      "url": "https://github.com/philschmidd/veyra-wallet",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Veyra, A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "en": "Veyra, A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "score": 0.8647
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "score": 0.7985
+    },
+    {
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 2405 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 2405 likes e 0 downloads.",
+      "score": 0.7838
+    },
+    {
+      "title": "google/magenta-realtime-3",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'audio-to-audio', com 527 likes e 17995 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'audio-to-audio', com 527 likes e 17995 downloads.",
+      "score": 0.5026
+    },
+    {
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "source": "The Register",
+      "kind": "news",
+      "category": "ia",
+      "pt": "We'll stream your screen to our AI model and operate your computer for you",
+      "en": "We'll stream your screen to our AI model and operate your computer for you",
+      "score": 0.4345
+    },
+    {
+      "title": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IA",
+      "url": "https://canaltech.com.br/hardware/dev-faz-rtx-3080-e-rx-6800-xt-compartilharem-vram-para-treinar-ia/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IAUm projeto experimental de código aberto chamado VRAMShare permite que placas de vídeo da NVIDIA e da AMD instaladas no mesmo PC troquem dados diretamente entre suas memórias de vídeo pelo barramento PCIe. O experimento elimina a necessidade de usar a memória RAM do sistema como ponte de comunicação entre GPUs incompatíveis, reduzindo a latência e dando sobrevida a placas antigas em meio à crise de preços no mercado de hardware.\nEm",
+      "en": "Dev faz GPUs Radeon e GeForce compartilharem VRAM para treinar IAUm projeto experimental de código aberto chamado VRAMShare permite que placas de vídeo da NVIDIA e da AMD instaladas no mesmo PC troquem dados diretamente entre suas memórias de vídeo pelo barramento PCIe. O experimento elimina a necessidade de usar a memória RAM do sistema como ponte de comunicação entre GPUs incompatíveis, reduzindo a latência e dando sobrevida a placas antigas em meio à crise de preços no mercado de hardware.\nEm",
+      "score": 0.381
+    },
+    {
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "en": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "score": 0.3766
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "DeepSeek-v4.1-Flash-1214",
+      "en": "DeepSeek-v4.1-Flash-1214",
+      "score": 0.7642
+    },
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Skydive",
+      "en": "Skydive",
+      "score": 0.7471
+    },
+    {
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Permission received from Arm to keep running this site",
+      "en": "Permission received from Arm to keep running this site",
+      "score": 0.7101
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "I found re-used images in Alzheimer's papers",
+      "en": "I found re-used images in Alzheimer's papers",
+      "score": 0.6279
+    },
+    {
+      "title": "What Engineers Should Ask Before Joining an AI Transformation Program",
+      "url": "https://dev.to/startupcafe/what-engineers-should-ask-before-joining-an-ai-transformation-program-2h8g",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "A message lands in your inbox: you have been picked for an AI program. There is a steering committee, a catchy acronym and a go-live date someone else chose. \n\nNobody has said which workflow changes, who reviews the output or who gets paged when a model call fails at 2 a.m. For an engineer, those gaps are the real project. \n\nThis article lists seven questions to ask before you say yes to enterprise AI transformation, with a good answer for each, and ends with a Python script that flags vague ans",
+      "en": "A message lands in your inbox: you have been picked for an AI program. There is a steering committee, a catchy acronym and a go-live date someone else chose. \n\nNobody has said which workflow changes, who reviews the output or who gets paged when a model call fails at 2 a.m. For an engineer, those gaps are the real project. \n\nThis article lists seven questions to ask before you say yes to enterprise AI transformation, with a good answer for each, and ends with a Python script that flags vague ans",
+      "score": 0.3997
+    },
+    {
+      "title": "Recruiter e-mail or apply form? A decision tree for Belgium and France",
+      "url": "https://dev.to/ir_raphalsellami_f30ecb/recruiter-e-mail-or-apply-form-a-decision-tree-for-belgium-and-france-2efc",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Raphaël Sellami, founder of JobSpeeder, a job search assistant, writes this guide for developers and other job seekers in Belgium and France. It gives a decision rule for choosing between an e-mail to the recruiter and the employer's apply form, using figures from the job ads our team collects.\n\n\n  \n  \n  Short answer\n\n\nE-mail the recruiter when three things are true: the ad prints an address, the employer does not insist on its own portal, and you can write a few lines that are specific to this ",
+      "en": "Raphaël Sellami, founder of JobSpeeder, a job search assistant, writes this guide for developers and other job seekers in Belgium and France. It gives a decision rule for choosing between an e-mail to the recruiter and the employer's apply form, using figures from the job ads our team collects.\n\n\n  \n  \n  Short answer\n\n\nE-mail the recruiter when three things are true: the ad prints an address, the employer does not insist on its own portal, and you can write a few lines that are specific to this ",
+      "score": 0.3497
+    },
+    {
+      "title": "Reading India's 2026 Macro Stress Through Public Data: GDP Revisions, FPI Flows, and the Youth Employment Gap",
+      "url": "https://dev.to/miles_3182f7b1a1b019b652a/reading-indias-2026-macro-stress-through-public-data-gdp-revisions-fpi-flows-and-the-youth-2chj",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "I have been pulling together public datasets on India's 2026 macroeconomic stress, and the interesting finding is not any single bad number, it is how four independent datasets, published by four different institutions, converge on the same quarter. This post is a structured walkthrough of that convergence. It is not a settled conclusion, and I would genuinely like pushback on the methodology.\nDataset 1: Rating agency revisions (H1 2026)\nThree independent agencies revised India's growth outlook",
+      "en": "I have been pulling together public datasets on India's 2026 macroeconomic stress, and the interesting finding is not any single bad number, it is how four independent datasets, published by four different institutions, converge on the same quarter. This post is a structured walkthrough of that convergence. It is not a settled conclusion, and I would genuinely like pushback on the methodology.\nDataset 1: Rating agency revisions (H1 2026)\nThree independent agencies revised India's growth outlook",
+      "score": 0.3494
+    },
+    {
+      "title": "Junior dev jobs ask for AI tools more often than for experience. Good.",
+      "url": "https://dev.to/connho/junior-dev-jobs-ask-for-ai-tools-more-often-than-for-experience-good-358e",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "\"Entry-level position, 3+ years of experience required\" is the oldest joke in tech hiring. I wanted to know if it still holds, so on December 15 I pulled 473 job postings from Indeed searches like \"junior software engineer\" and \"entry level software developer\", across the US, Remote, and six big metros.\n\n158 of them were junior or entry-level developer jobs by title, counting the same job in two cities once. The joke mostly doesn't hold. What replaced it is more interesting.\n\n\n  \n  \n  The number",
+      "en": "\"Entry-level position, 3+ years of experience required\" is the oldest joke in tech hiring. I wanted to know if it still holds, so on December 15 I pulled 473 job postings from Indeed searches like \"junior software engineer\" and \"entry level software developer\", across the US, Remote, and six big metros.\n\n158 of them were junior or entry-level developer jobs by title, counting the same job in two cities once. The joke mostly doesn't hold. What replaced it is more interesting.\n\n\n  \n  \n  The number",
+      "score": 0.3494
+    },
+    {
+      "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+      "url": "https://arxiv.org/abs/2612.22815v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce a",
+      "en": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce a",
+      "score": 0.4737
+    },
+    {
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "url": "https://arxiv.org/abs/2612.22806v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, spars",
+      "en": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a costly and error-prone process. Here we introduce the operator language model (OLM), a world model of PDEs that obtains solutions across 30 families of equations directly from written descriptions, spars",
+      "score": 0.4736
+    },
+    {
+      "title": "KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents",
+      "url": "https://arxiv.org/abs/2612.22802v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention caches still grow with trajectory length, and training-free eviction heuristics often inflate model turns and tool calls even when final pass rate appears unchanged. We introduce KV-CHE",
+      "en": "In long-horizon tool-using agents, exploratory reasoning and tool observations typically occupy over two-thirds of resident context, exhausting GPU memory and triggering prefix-cache thrashing in local multi-session serving. While architectural compression and quantization reduce per-token KV footprint, attention caches still grow with trajectory length, and training-free eviction heuristics often inflate model turns and tool calls even when final pass rate appears unchanged. We introduce KV-CHE",
+      "score": 0.4736
+    },
+    {
+      "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+      "url": "https://arxiv.org/abs/2612.22794v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures",
+      "en": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historically been studied in isolation within formal frameworks, while existing benchmarks typically encode preferences as personas or attribute-value constraints, assessed as a whole. To study these structures",
+      "score": 0.4734
+    },
+    {
+      "title": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "en": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "score": 0.7231
+    },
+    {
+      "title": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "en": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "score": 0.6162
+    },
+    {
+      "title": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+      "en": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+      "score": 0.5875
+    }
+  ]
+}
