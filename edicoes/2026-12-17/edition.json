@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-17",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "en": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "score": 0.8509
+    },
+    {
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "score": 0.7898
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "en": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "score": 0.7897
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "I don't want your goddamn Claude output",
+      "en": "I don't want your goddamn Claude output",
+      "score": 0.7215
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Gemini Titanium",
+      "en": "Gemini Titanium",
+      "score": 0.6562
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-video', com 16067 likes e 3390345 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-video', com 16067 likes e 3390345 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+      "source": "The Register",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "en": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "score": 0.397
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "The end of Anna's Archive",
+      "en": "The end of Anna's Archive",
+      "score": 0.7602
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Own Your Phone",
+      "en": "Own Your Phone",
+      "score": 0.7106
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "We call upon Congress to protect open source and open-weight A.I.",
+      "en": "We call upon Congress to protect open source and open-weight A.I.",
+      "score": 0.7091
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Windscribe Is Leaving Canada",
+      "en": "Windscribe Is Leaving Canada",
+      "score": 0.6695
+    },
+    {
+      "title": "招聘板已有 219 家公司 — 12 月 16 日新增八家数据与平台雇主",
+      "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/zhao-pin-ban-yi-you-219-jia-gong-si-12-yue-16-ri-xin-zeng-ba-jia-shu-ju-yu-ping-tai-gu-zhu-1l6p",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "我维护 OpenJob。\n\n2026 年 12 月 16 日，招聘板从 211 家公司 / 213 个职位增长到 219 家公司 / 221 个职位。新增的八家雇主是 EDB、DataHub、Starburst、Actian、InterSystems、Exasol、Fastly 和 Mux（PR #565-#580）。每个职位在加入前都已在雇主自己的页面或 ATS 上核对过。\n\n\n  \n  \n  雇主公布了薪资的职位\n\n\n\n\nDataHub, Staff Backend, Catalog（混合办公，Palo Alto）：$225,000-$300,000\n\nStarburst, Senior Software Engineer, Connectors（混合办公，Boston）：$180,000-$225,000\n\nInterSystems, Principal Systems Developer, Kernel（Boston）：$144,000-$205,000\n\n\n\n  \n  \n  未公布薪资的职位\n\n\n\n\nEDB, ML Engineer（远程）\n\nActian, Dir",
+      "en": "我维护 OpenJob。\n\n2026 年 12 月 16 日，招聘板从 211 家公司 / 213 个职位增长到 219 家公司 / 221 个职位。新增的八家雇主是 EDB、DataHub、Starburst、Actian、InterSystems、Exasol、Fastly 和 Mux（PR #565-#580）。每个职位在加入前都已在雇主自己的页面或 ATS 上核对过。\n\n\n  \n  \n  雇主公布了薪资的职位\n\n\n\n\nDataHub, Staff Backend, Catalog（混合办公，Palo Alto）：$225,000-$300,000\n\nStarburst, Senior Software Engineer, Connectors（混合办公，Boston）：$180,000-$225,000\n\nInterSystems, Principal Systems Developer, Kernel（Boston）：$144,000-$205,000\n\n\n\n  \n  \n  未公布薪资的职位\n\n\n\n\nEDB, ML Engineer（远程）\n\nActian, Dir",
+      "score": 0.3994
+    },
+    {
+      "title": "219 companies on the board — eight data and platform employers added December 16",
+      "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/219-companies-on-the-board-eight-data-and-platform-employers-added-december-16-14me",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "I maintain OpenJob.\n\nOn December 16, 2026, the board grew to 219 companies / 221 roles, up from 211 companies / 213 roles. The eight additions are EDB, DataHub, Starburst, Actian, InterSystems, Exasol, Fastly, and Mux (PRs #565-#580). Each role was checked on the employer's own page or ATS before it was added.\n\n\n  \n  \n  Pay stated by the employer\n\n\n\n\nDataHub, Staff Backend, Catalog (hybrid, Palo Alto): $225,000-$300,000\n\nStarburst, Senior Software Engineer, Connectors (hybrid, Boston): $180,00",
+      "en": "I maintain OpenJob.\n\nOn December 16, 2026, the board grew to 219 companies / 221 roles, up from 211 companies / 213 roles. The eight additions are EDB, DataHub, Starburst, Actian, InterSystems, Exasol, Fastly, and Mux (PRs #565-#580). Each role was checked on the employer's own page or ATS before it was added.\n\n\n  \n  \n  Pay stated by the employer\n\n\n\n\nDataHub, Staff Backend, Catalog (hybrid, Palo Alto): $225,000-$300,000\n\nStarburst, Senior Software Engineer, Connectors (hybrid, Boston): $180,00",
+      "score": 0.3993
+    },
+    {
+      "title": "Subconscious Coaching vs Therapy vs Hypnotherapy: What Is the Difference?",
+      "url": "https://dev.to/mohsinaaahmad/subconscious-coaching-vs-therapy-vs-hypnotherapy-what-is-the-difference-463i",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Originally published at Quantum Leaders by Mohsinaa Ahmad, Subconscious Specialist, Dubai.\n\nTherapy treats mental health conditions and processes trauma clinically, hypnotherapy uses guided relaxation to work on a specific habit or response, and subconscious coaching helps functioning people find and change the beliefs that hold back their goals. They overlap in places, but they are not interchangeable, and a good practitioner in any of them will tell you where their work stops.\n\nI am a Subconsc",
+      "en": "Originally published at Quantum Leaders by Mohsinaa Ahmad, Subconscious Specialist, Dubai.\n\nTherapy treats mental health conditions and processes trauma clinically, hypnotherapy uses guided relaxation to work on a specific habit or response, and subconscious coaching helps functioning people find and change the beliefs that hold back their goals. They overlap in places, but they are not interchangeable, and a good practitioner in any of them will tell you where their work stops.\n\nI am a Subconsc",
+      "score": 0.3986
+    },
+    {
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "source": "The Pragmatic Engineer",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "en": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "score": 0.3569
+    },
+    {
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "url": "https://arxiv.org/abs/2612.27228v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted ",
+      "en": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted ",
+      "score": 0.4603
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU mem",
+      "en": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU mem",
+      "score": 0.4603
+    },
+    {
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "https://arxiv.org/abs/2612.27211v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in th",
+      "en": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in th",
+      "score": 0.4602
+    },
+    {
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "url": "https://arxiv.org/abs/2612.27206v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: ",
+      "en": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then creates new scenes without any further LLM inference. Our approach mimics how humans build simulators: ",
+      "score": 0.4601
+    },
+    {
+      "title": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "en": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "score": 0.7768
+    },
+    {
+      "title": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "🎬 Open-source Higgsfield & LibTV alternative, 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "en": "🎬 Open-source Higgsfield & LibTV alternative, 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "score": 0.7689
+    },
+    {
+      "title": "huami1314/Facet",
+      "url": "https://github.com/huami1314/Facet",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "iOS Wallet card face, status bar & system customization utility (iOS 16.0-27.3 RC)",
+      "en": "iOS Wallet card face, status bar & system customization utility (iOS 16.0-27.3 RC)",
+      "score": 0.5439
+    }
+  ]
+}
