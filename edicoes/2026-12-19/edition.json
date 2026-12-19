@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-19",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "en": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "score": 0.8076
+    },
+    {
+      "title": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "score": 0.8067
+    },
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Anna's Archive Torrent Swarm Triage",
+      "en": "Anna's Archive Torrent Swarm Triage",
+      "score": 0.761
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Gemini Helium",
+      "en": "Gemini Helium",
+      "score": 0.7194
+    },
+    {
+      "title": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-3d', com 492 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-3d', com 492 likes e 0 downloads.",
+      "score": 0.6259
+    },
+    {
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 618 likes e 4645 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 618 likes e 4645 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "en": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "score": 0.4483
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Long Live Anna's Archive",
+      "en": "Long Live Anna's Archive",
+      "score": 0.7479
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "The Hacker News community in your city",
+      "en": "The Hacker News community in your city",
+      "score": 0.7057
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Goodbye Electron: Native desktop and web on Rune",
+      "en": "Goodbye Electron: Native desktop and web on Rune",
+      "score": 0.6942
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Unshredding the Epstein Files",
+      "en": "Unshredding the Epstein Files",
+      "score": 0.6691
+    },
+    {
+      "title": "How To Improve Retention Using Excellent User Research Strategies- Part 1",
+      "url": "https://dev.to/salemevb/how-to-improve-retention-using-excellent-user-research-strategies-part-1-3pd6",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Across all verticals, trends have proven that no SaaS product can survive if it does not retain its customers. The implication then is that customer retention remains a prevalent topic from the smallest to the largest product teams. More recently,  most early stage companies hire experts to manage customer churn and retention using different methods.\n\nAt its core, a products’ customer retention rates reflect its capacity to consistently deliver value in its operating market. It is mostly the art",
+      "en": "Across all verticals, trends have proven that no SaaS product can survive if it does not retain its customers. The implication then is that customer retention remains a prevalent topic from the smallest to the largest product teams. More recently,  most early stage companies hire experts to manage customer churn and retention using different methods.\n\nAt its core, a products’ customer retention rates reflect its capacity to consistently deliver value in its operating market. It is mostly the art",
+      "score": 0.3986
+    },
+    {
+      "title": "The promotion nobody applied for: robot manager",
+      "url": "https://dev.to/macro8n/the-promotion-nobody-applied-for-robot-manager-2inb",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "One of the most interesting things I've heard as a tool maker wasn't a feature request. It was this: a customer was promoted at his company to manage the robots, and, by his own account, he got there using Macro 8N, the automation tool I created.\n\nI won't name him or his company, and I don't have tidy numbers to decorate the story. What stayed with me is the career lesson hiding inside it, because it applies far beyond one tool.\n\n\n  \n  \n  Nobody promotes a script. They promote reliability.\n\n\nA ",
+      "en": "One of the most interesting things I've heard as a tool maker wasn't a feature request. It was this: a customer was promoted at his company to manage the robots, and, by his own account, he got there using Macro 8N, the automation tool I created.\n\nI won't name him or his company, and I don't have tidy numbers to decorate the story. What stayed with me is the career lesson hiding inside it, because it applies far beyond one tool.\n\n\n  \n  \n  Nobody promotes a script. They promote reliability.\n\n\nA ",
+      "score": 0.3498
+    },
+    {
+      "title": "We Pulled 4,388 Live Remote Tech & AI Jobs With Published Salaries Straight From 232 Company ATS APIs (Free CSV + Findings)",
+      "url": "https://dev.to/kz_611/we-pulled-4388-live-remote-tech-ai-jobs-with-published-salaries-straight-from-232-company-ats-2ddj",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Instead of trusting self-reported salary surveys or stale job aggregators, we queried 319 salary-transparent company ATS JSON boards (Ashby, Lever, and Recruitee) directly via pure Node.js 22 fetch() in ~20 seconds and filtered down to remote-eligible roles with explicit published compensation.\n\n\n  \n  \n  Key Findings (Live Snapshot, Auto-Updated Daily at 06:00 UTC)\n\n\n\n\n4,388 live remote jobs with explicit compensation across 232 companies (OpenAI, Cohere, Harvey, Ramp, Plaid, Snowflake, ClickHo",
+      "en": "Instead of trusting self-reported salary surveys or stale job aggregators, we queried 319 salary-transparent company ATS JSON boards (Ashby, Lever, and Recruitee) directly via pure Node.js 22 fetch() in ~20 seconds and filtered down to remote-eligible roles with explicit published compensation.\n\n\n  \n  \n  Key Findings (Live Snapshot, Auto-Updated Daily at 06:00 UTC)\n\n\n\n\n4,388 live remote jobs with explicit compensation across 232 companies (OpenAI, Cohere, Harvey, Ramp, Plaid, Snowflake, ClickHo",
+      "score": 0.3496
+    },
+    {
+      "title": "DAY-0",
+      "url": "https://dev.to/akshita_panwar/day-0-k3a",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "I've been wanting to do this for a while, so here we go.\nI'm a second-year CSE (AI/ML) student, and one of my biggest goals right now is to land a good tech opportunity by Summer 2027.\n\nI know there's quite a bit I need to work on before I get there. So instead of constantly planning, changing roadmaps and wondering where to start, I'm finally committing to one.\nHere's what the next few months are going to look like:\n\nDSA & Competitive Programming\n\nFor the first 30 days, the target is 1-2 DSA qu",
+      "en": "I've been wanting to do this for a while, so here we go.\nI'm a second-year CSE (AI/ML) student, and one of my biggest goals right now is to land a good tech opportunity by Summer 2027.\n\nI know there's quite a bit I need to work on before I get there. So instead of constantly planning, changing roadmaps and wondering where to start, I'm finally committing to one.\nHere's what the next few months are going to look like:\n\nDSA & Competitive Programming\n\nFor the first 30 days, the target is 1-2 DSA qu",
+      "score": 0.3489
+    },
+    {
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "url": "https://arxiv.org/abs/2612.29429v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over acce",
+      "en": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constraint formulation reduces the constrained primal problem to unconstrained convex optimization over acce",
+      "score": 0.4197
+    },
+    {
+      "title": "Executable annotations of SAE features",
+      "url": "https://arxiv.org/abs/2612.29416v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate eve",
+      "en": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate eve",
+      "score": 0.4197
+    },
+    {
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "https://arxiv.org/abs/2612.29415v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belo",
+      "en": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belo",
+      "score": 0.4197
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "url": "https://arxiv.org/abs/2612.29447v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and ",
+      "en": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and ",
+      "score": 0.3698
+    },
+    {
+      "title": "heartchameleonneedle/Lossless-Scaling-2026",
+      "url": "https://github.com/heartchameleonneedle/Lossless-Scaling-2026",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "score": 0.7691
+    },
+    {
+      "title": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux, real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "en": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux, real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "score": 0.7664
+    },
+    {
+      "title": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "en": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "score": 0.6371
+    },
+    {
+      "title": "IA-pour-adultes/ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "en": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "score": 0.5961
+    }
+  ]
+}
