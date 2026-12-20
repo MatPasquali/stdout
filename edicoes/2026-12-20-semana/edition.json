@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-20",
+  "weekly": true,
+  "range": "14/12 a 20/12",
+  "intro": {
+    "pt": "Os destaques de tecnologia da semana, reunidos em uma edição.",
+    "en": "This week's top tech stories, gathered in one edition."
+  },
+  "credits": "resumo compilado automaticamente por stdout",
+  "items": [
+    {
+      "title": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "en": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "score": 0.9482
+    },
+    {
+      "title": "philschmidd/veyra-wallet",
+      "url": "https://github.com/philschmidd/veyra-wallet",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Veyra, A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "en": "Veyra, A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture.",
+      "score": 0.8647
+    },
+    {
+      "title": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "en": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "score": 0.8509
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Researcher releases iOS zero-day after no response from Apple",
+      "en": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 0.8268
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Search smuggling: AI rigs its research to prove its point",
+      "en": "Search smuggling: AI rigs its research to prove its point",
+      "score": 0.8092
+    },
+    {
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1309 likes e 6081 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1309 likes e 6081 downloads.",
+      "score": 0.8083
+    },
+    {
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "en": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+      "score": 0.8076
+    },
+    {
+      "title": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "en": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "score": 0.8067
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "score": 0.7985
+    },
+    {
+      "title": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "en": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "score": 0.7929
+    },
+    {
+      "title": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "en": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
+      "score": 0.791
+    },
+    {
+      "title": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "en": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "score": 0.7898
+    }
+  ]
+}
