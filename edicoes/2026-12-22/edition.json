@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-22",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "en": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "score": 0.7781
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "\"I can't give you that tokenizer\"",
+      "en": "\"I can't give you that tokenizer\"",
+      "score": 0.7671
+    },
+    {
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "en": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "score": 0.7106
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "score": 0.7398
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "I'm canceling my Anthropic Max subscription",
+      "en": "I'm canceling my Anthropic Max subscription",
+      "score": 0.7294
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "en": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "score": 0.7151
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Ask HN: Where did you move to from Claude Code",
+      "en": "Ask HN: Where did you move to from Claude Code",
+      "score": 0.7143
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Opus 5.6 and Sonnet 5.6",
+      "en": "Opus 5.6 and Sonnet 5.6",
+      "score": 0.7123
+    },
+    {
+      "title": "Galaxy Z Flip 7 (256 GB) tem preço similar ao da Black November na Amazon",
+      "url": "https://tecnoblog.net/achados/galaxy-z-flip-7-256-gb-tem-preco-similar-ao-da-black-november-na-amazon/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Galaxy Z Flip 7 com tela interna de 6,9 polegadas e chipset intermediário sai pela metade do preço com pagamento via Pix\nGalaxy Z Flip 7 (256 GB) tem preço similar ao da Black November na Amazon",
+      "en": "Galaxy Z Flip 7 com tela interna de 6,9 polegadas e chipset intermediário sai pela metade do preço com pagamento via Pix\nGalaxy Z Flip 7 (256 GB) tem preço similar ao da Black November na Amazon",
+      "score": 0.3995
+    },
+    {
+      "title": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
+      "url": "https://olhardigital.com.br/2026/12/22/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon-22/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Se o seu computador está pedindo mais velocidade e espaço, este é o momento certo para agir. Reunimos três opções de SSDs NVMe com interface PCIe Gen4 em promoção na Amazon, modelos confiáveis da Western Digital e Kingston que entregam desempenho real no dia a dia, seja para games, edição de vídeo ou uso […]\nO post Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon apareceu primeiro em Olhar Digital.",
+      "en": "Se o seu computador está pedindo mais velocidade e espaço, este é o momento certo para agir. Reunimos três opções de SSDs NVMe com interface PCIe Gen4 em promoção na Amazon, modelos confiáveis da Western Digital e Kingston que entregam desempenho real no dia a dia, seja para games, edição de vídeo ou uso […]\nO post Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon apareceu primeiro em Olhar Digital.",
+      "score": 0.3975
+    },
+    {
+      "title": "Samsung lança chip Exynos 2700, cotado para o Galaxy S27",
+      "url": "https://tecnoblog.net/noticias/samsung-lanca-chip-exynos-2700-cotado-para-o-galaxy-s27/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Processador de 2 nanômetros promete desempenho gráfico até 33% maior e traz um novo desenho para dissipar calor.\nSamsung lança chip Exynos 2700, cotado para o Galaxy S27",
+      "en": "Processador de 2 nanômetros promete desempenho gráfico até 33% maior e traz um novo desenho para dissipar calor.\nSamsung lança chip Exynos 2700, cotado para o Galaxy S27",
+      "score": 0.3964
+    },
+    {
+      "title": "Após vitórias democratas, Musk reforça atuação política nos EUA",
+      "url": "https://olhardigital.com.br/2026/12/22/pro/apos-vitorias-democratas-musk-reforca-atuacao-politica-nos-eua/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Tesla e SpaceX anunciaram vagas em relações governamentais; o X também procura um diretor para atuar junto a autoridades federais\nO post Após vitórias democratas, Musk reforça atuação política nos EUA apareceu primeiro em Olhar Digital.",
+      "en": "Tesla e SpaceX anunciaram vagas em relações governamentais; o X também procura um diretor para atuar junto a autoridades federais\nO post Após vitórias democratas, Musk reforça atuação política nos EUA apareceu primeiro em Olhar Digital.",
+      "score": 0.3982
+    },
+    {
+      "title": "I Can Build an Entire App With AI. But Am I Really Becoming a Better Developer?",
+      "url": "https://dev.to/sathishvaran_e/i-can-build-an-entire-app-with-ai-but-am-i-really-becoming-a-better-developer-3c21",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "I can build an entire application with AI.\n\nBut does that mean I'm becoming a better software engineer?\n\nAs an IT undergraduate exploring AI and software development, I've started questioning the difference between building faster and learning deeper.\n\nAI can generate code, design interfaces and help debug applications.\n\nBut understanding architecture, making engineering decisions and taking responsibility for the code we ship still matters.\n\nI've published my first technical article exploring t",
+      "en": "I can build an entire application with AI.\n\nBut does that mean I'm becoming a better software engineer?\n\nAs an IT undergraduate exploring AI and software development, I've started questioning the difference between building faster and learning deeper.\n\nAI can generate code, design interfaces and help debug applications.\n\nBut understanding architecture, making engineering decisions and taking responsibility for the code we ship still matters.\n\nI've published my first technical article exploring t",
+      "score": 0.3493
+    },
+    {
+      "title": "Ryant Connelly on Learning in Public Without Pretending",
+      "url": "https://dev.to/ryantconnelly/ryant-connelly-on-learning-in-public-without-pretending-28lk",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "By Ryant Connelly\n\nLearning in public can change your career, but only if you stay honest. Share what you are studying, what confused you, and what finally clicked. People trust a learner who shows real progress more than someone pretending to be an expert overnight. Your notes today may become the guide another beginner needed.\n\nPick one skill with a clear payoff: AI tools for your job, basic investing, bookkeeping, writing, or a trade-related business skill. Study in short daily sessions and p",
+      "en": "By Ryant Connelly\n\nLearning in public can change your career, but only if you stay honest. Share what you are studying, what confused you, and what finally clicked. People trust a learner who shows real progress more than someone pretending to be an expert overnight. Your notes today may become the guide another beginner needed.\n\nPick one skill with a clear payoff: AI tools for your job, basic investing, bookkeeping, writing, or a trade-related business skill. Study in short daily sessions and p",
+      "score": 0.3482
+    },
+    {
+      "title": "Salário de R$ 17 mil: ANPD abre primeiro concurso",
+      "url": "https://tecnoblog.net/noticias/anpd-abre-primeiro-concurso-publico-salario-comeca-em-r-17-mil/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Seleção oferece 50 vagas para profissionais com nível superior em quatro especialidades. Inscrições começam em 28/12, com taxa de R$ 160. \nSalário de R$ 17 mil: ANPD abre primeiro concurso",
+      "en": "Seleção oferece 50 vagas para profissionais com nível superior em quatro especialidades. Inscrições começam em 28/12, com taxa de R$ 160. \nSalário de R$ 17 mil: ANPD abre primeiro concurso",
+      "score": 0.3462
+    },
+    {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://arxiv.org/abs/2612.35524v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds ",
+      "en": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds ",
+      "score": 0.4589
+    },
+    {
+      "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+      "url": "https://arxiv.org/abs/2612.35501v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a ",
+      "en": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distributed attention heads and feed-forward neurons. Our goal is to understand whether these component interactions contain behavior-specific patterns and whether these patterns can be expressed in an interpretable form. To achieve this, we propose Graph2Rule, a framework to represent the computation of a ",
+      "score": 0.4588
+    },
+    {
+      "title": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+      "url": "https://arxiv.org/abs/2612.35491v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (IP transformations) - operations that alter an object's 3D position, orientation, background, or scene composition. To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of ",
+      "en": "Vision foundation models trained via self-supervised learning learn powerful semantic representations, yet their robustness to spatial and contextual changes in objects remains poorly understood. In this work, we study foundation model equivariance under object identity-preserving transformations (IP transformations) - operations that alter an object's 3D position, orientation, background, or scene composition. To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of ",
+      "score": 0.4588
+    },
+    {
+      "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+      "url": "https://arxiv.org/abs/2612.35488v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely",
+      "en": "In Electronic Design Automation (EDA), physical design largely determines a chip's power, performance, and area (PPA). While some AI-for-EDA approaches tune flow parameters, we ask whether Large Language Model (LLM) agents can design and implement placement and routing algorithms from scratch without existing EDA engines. To our knowledge, we are the first to show that the resulting tools can outperform both OpenROAD and a leading commercial flow. (1) Surpassing existing EDA tools. Guided solely",
+      "score": 0.4587
+    },
+    {
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "21ar/open-ui",
+      "en": "21ar/open-ui",
+      "score": 0.0736
+    }
+  ]
+}
