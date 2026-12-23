@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-23",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "en": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 0.7994
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Tell HN: Claude Is Stopping My Everything",
+      "en": "Tell HN: Claude Is Stopping My Everything",
+      "score": 0.7713
+    },
+    {
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "en": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "score": 0.7372
+    },
+    {
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 4814 likes e 175509 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 4814 likes e 175509 downloads.",
+      "score": 0.6
+    },
+    {
+      "title": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 880 likes e 2794246 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 880 likes e 2794246 downloads.",
+      "score": 0.5438
+    },
+    {
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "en": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "score": 0.4468
+    },
+    {
+      "title": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazer",
+      "url": "https://canaltech.com.br/inteligencia-artificial/o-que-e-o-google-antigravity-saiba-o-que-a-plataforma-de-agentes-de-ia-consegue-fazer/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "ia",
+      "pt": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazerO Google Antigravity é uma plataforma de desenvolvimento com agentes de inteligência artificial que oferece acesso gratuito a desenvolvedores individuais e planos específicos para empresas e organizações. Agora, o serviço também conta com aplicativos para Android e iOS, que ajudam a acompanhar tarefas, orientar agentes e aprovar alterações pelo celular, mesmo longe do computador. A ferramenta também tem versões",
+      "en": "O que é o Google Antigravity? Saiba o que a plataforma de agentes de IA consegue fazerO Google Antigravity é uma plataforma de desenvolvimento com agentes de inteligência artificial que oferece acesso gratuito a desenvolvedores individuais e planos específicos para empresas e organizações. Agora, o serviço também conta com aplicativos para Android e iOS, que ajudam a acompanhar tarefas, orientar agentes e aprovar alterações pelo celular, mesmo longe do computador. A ferramenta também tem versões",
+      "score": 0.3983
+    },
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Starship Caught",
+      "en": "Starship Caught",
+      "score": 0.7604
+    },
+    {
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Tell HN: Upvote interesting stories on /newest",
+      "en": "Tell HN: Upvote interesting stories on /newest",
+      "score": 0.7197
+    },
+    {
+      "title": "Em até 10x: iPad Pro 13” com chip M4 tem 41% OFF no Mercado Livre",
+      "url": "https://tecnoblog.net/achados/em-ate-10x-ipad-pro-13-com-chip-m4-tem-41-off-no-mercado-livre/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "industria",
+      "pt": "iPad Pro M4 Wi-Fi (256 GB) tem tela OLED de 13\" com ProMotion e GPU com suporte a ray tracing; tablet da Apple sai 41% abaixo do preço original no prazo\nEm até 10x: iPad Pro 13” com chip M4 tem 41% OFF no Mercado Livre",
+      "en": "iPad Pro M4 Wi-Fi (256 GB) tem tela OLED de 13\" com ProMotion e GPU com suporte a ray tracing; tablet da Apple sai 41% abaixo do preço original no prazo\nEm até 10x: iPad Pro 13” com chip M4 tem 41% OFF no Mercado Livre",
+      "score": 0.447
+    },
+    {
+      "title": "Caixas de Som Bluetooth em promoção: escolha a sua e leve o som para qualquer lugar",
+      "url": "https://olhardigital.com.br/2026/12/23/reviews/caixas-de-som-bluetooth-em-promocao-escolha-a-sua-e-leve-o-som-para-qualquer-lugar/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Se você está em busca de uma caixa de som Bluetooth para animar qualquer ambiente, seja na praia, em festas ou durante uma viagem , , a Amazon reúne neste momento cinco opções bem interessantes, com modelos resistentes à água, som potente e conexões versáteis. Confira a seleção que preparamos e encontre a que mais […]\nO post Caixas de Som Bluetooth em promoção: escolha a sua e leve o som para qualquer lugar apareceu primeiro em Olhar Digital.",
+      "en": "Se você está em busca de uma caixa de som Bluetooth para animar qualquer ambiente, seja na praia, em festas ou durante uma viagem , , a Amazon reúne neste momento cinco opções bem interessantes, com modelos resistentes à água, som potente e conexões versáteis. Confira a seleção que preparamos e encontre a que mais […]\nO post Caixas de Som Bluetooth em promoção: escolha a sua e leve o som para qualquer lugar apareceu primeiro em Olhar Digital.",
+      "score": 0.3993
+    },
+    {
+      "title": "The application form is your first test: 15 online apply mistakes that reject government job applications in Pakistan",
+      "url": "https://dev.to/irfanali2026/the-application-form-is-your-first-test-15-online-apply-mistakes-that-reject-government-job-5e9l",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Most people imagine that a government job application succeeds or fails in the written test. In practice, many candidates never reach that stage. Their forms are removed during scrutiny, the quiet screening step where a department compares every field against the advertisement and the candidate's original documents.\n\nThe reasons are usually painfully ordinary. A CNIC number typed from memory with one digit wrong. A name spelled one way on the form and another way on the degree. A domicile distri",
+      "en": "Most people imagine that a government job application succeeds or fails in the written test. In practice, many candidates never reach that stage. Their forms are removed during scrutiny, the quiet screening step where a department compares every field against the advertisement and the candidate's original documents.\n\nThe reasons are usually painfully ordinary. A CNIC number typed from memory with one digit wrong. A name spelled one way on the form and another way on the degree. A domicile distri",
+      "score": 0.349
+    },
+    {
+      "title": "Why I built an anti-cheat skill verification platform so real devs stop losing remote jobs to AI overlays",
+      "url": "https://dev.to/mubarak_abubakar/why-i-built-an-anti-cheat-skill-verification-platform-so-real-devs-stop-losing-remote-jobs-to-ai-4gge",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Right now, technical hiring is broken for both sides:\n\n\nHiring teams are getting flooded with candidates using hidden AI overlays to breeze through live coding screens, only to struggle on day one.\nHonest developers who actually know how to build are getting buried under thousands of AI-generated resumes and losing remote opportunities to people who cheat the interview.\nThat is why I built HireFlex (https://apexhirex.vercel.app/) an evidence-led assessment and verified talent platform designed to",
+      "en": "Right now, technical hiring is broken for both sides:\n\n\nHiring teams are getting flooded with candidates using hidden AI overlays to breeze through live coding screens, only to struggle on day one.\nHonest developers who actually know how to build are getting buried under thousands of AI-generated resumes and losing remote opportunities to people who cheat the interview.\nThat is why I built HireFlex (https://apexhirex.vercel.app/) an evidence-led assessment and verified talent platform designed to",
+      "score": 0.348
+    },
+    {
+      "title": "Build a Remote Jobs Newsletter or Job Board Feed with One API Call (and Keep the Attribution Right)",
+      "url": "https://dev.to/cobaltfern/build-a-remote-jobs-newsletter-or-job-board-feed-with-one-api-call-and-keep-the-attribution-right-2afg",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Niche job newsletters are one of the simplest content businesses to start: pick a role (say \"remote data jobs in Europe\"), collect the new postings every day, and send them to subscribers. The collecting is the annoying part. Four of the better-known remote job sources each publish a feed, in four different formats, with four sets of rules about credit.\n\nThis post builds the daily collection step in Python, and covers the part most tutorials skip: using the data in a way the sources allow.\n\n\n  \n",
+      "en": "Niche job newsletters are one of the simplest content businesses to start: pick a role (say \"remote data jobs in Europe\"), collect the new postings every day, and send them to subscribers. The collecting is the annoying part. Four of the better-known remote job sources each publish a feed, in four different formats, with four sets of rules about credit.\n\nThis post builds the daily collection step in Python, and covers the part most tutorials skip: using the data in a way the sources allow.\n\n\n  \n",
+      "score": 0.3472
+    },
+    {
+      "title": "Hello",
+      "url": "https://dev.to/rohini_pandit/hello-52ba",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "👋",
+      "en": "👋",
+      "score": 0.2985
+    },
+    {
+      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "url": "https://arxiv.org/abs/2612.37753v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 ",
+      "en": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 ",
+      "score": 0.459
+    },
+    {
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically w",
+      "en": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically w",
+      "score": 0.4589
+    },
+    {
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "url": "https://arxiv.org/abs/2612.37726v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical technique",
+      "en": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical technique",
+      "score": 0.4589
+    },
+    {
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://arxiv.org/abs/2612.37697v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addres",
+      "en": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addres",
+      "score": 0.4586
+    },
+    {
+      "title": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "en": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "score": 0.7294
+    },
+    {
+      "title": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "en": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "score": 0.7278
+    },
+    {
+      "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "en": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "score": 0.5866
+    },
+    {
+      "title": "arkanapatrick/AI-Waifu-Generator",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "en": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "score": 0.5861
+    }
+  ]
+}
