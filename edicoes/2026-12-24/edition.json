@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-24",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Upload your agent logs to accelerate open-source LLM research",
+      "en": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 0.8548
+    },
+    {
+      "title": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "en": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "score": 0.8123
+    },
+    {
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Judge bans Meta glasses in the Netherlands",
+      "en": "Judge bans Meta glasses in the Netherlands",
+      "score": 0.7842
+    },
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "I hope Anthropic don’t bring an end to our luck",
+      "en": "I hope Anthropic don’t bring an end to our luck",
+      "score": 0.644
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-video', com 17088 likes e 3709219 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-video', com 17088 likes e 3709219 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 728 likes e 4275 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 728 likes e 4275 downloads.",
+      "score": 0.4382
+    },
+    {
+      "title": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "url": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Midea AI Ecomaster está 17% mais barato em oferta no Magazine Luiza. Modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes\nAr-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "en": "Midea AI Ecomaster está 17% mais barato em oferta no Magazine Luiza. Modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes\nAr-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "score": 0.3965
+    },
+    {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Shellvetica",
+      "en": "Shellvetica",
+      "score": 0.7561
+    },
+    {
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Clint Eastwood has died",
+      "en": "Clint Eastwood has died",
+      "score": 0.7062
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Kimi K3.2 Flash",
+      "en": "Kimi K3.2 Flash",
+      "score": 0.6653
+    },
+    {
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Pi Roam",
+      "en": "Pi Roam",
+      "score": 0.6471
+    },
+    {
+      "title": "274 companies on the board — eight employers added December 23",
+      "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/274-companies-on-the-board-eight-employers-added-december-23-43lb",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "I maintain OpenJob. On December 23, 2026, the native board grew to 274 companies and 276 roles, up from 266 companies and 268 roles the day before.\n\nThe eight additions were Aqua Security, Sonrai Security, Nirmata, Descope, FusionAuth, WorkOS, Logz.io, and Better Stack, cloud security, identity, and observability platforms, each checked on the employer's own careers page or official listing before filing. Roles your agent can read as structured data, not scraped pages.\n\n\n  \n  \n  The roles\n\n\n\n\nA",
+      "en": "I maintain OpenJob. On December 23, 2026, the native board grew to 274 companies and 276 roles, up from 266 companies and 268 roles the day before.\n\nThe eight additions were Aqua Security, Sonrai Security, Nirmata, Descope, FusionAuth, WorkOS, Logz.io, and Better Stack, cloud security, identity, and observability platforms, each checked on the employer's own careers page or official listing before filing. Roles your agent can read as structured data, not scraped pages.\n\n\n  \n  \n  The roles\n\n\n\n\nA",
+      "score": 0.4984
+    },
+    {
+      "title": "招聘板已有 274 家公司 — 12 月 23 日新增八家雇主",
+      "url": "https://dev.to/bill_zuo_921a4a2d393c9d32/zhao-pin-ban-yi-you-274-jia-gong-si-12-yue-23-ri-xin-zeng-ba-jia-gu-zhu-1dim",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "我维护 OpenJob。*2026 年 12 月 23 日，原生招聘板增长到 **274 家公司和 276 个职位*，前一天为 266 家公司和 268 个职位。\n\n新增的八家是 Aqua Security、Sonrai Security、Nirmata、Descope、FusionAuth、WorkOS、Logz.io 和 Better Stack, , 云安全、身份认证与可观测性平台，每家在收录前都已在雇主自己的招聘页面或官方职位列表上核对。你的智能体可以直接把这些职位当作结构化数据读取，而不是抓取网页。\n\n\n  \n  \n  职位列表\n\n\n\n\nAqua Security, 高级安全研究员，以色列拉马特甘。未注明薪资。\n\nSonrai Security, 销售工程师，远程（美国费城）。未注明薪资。\n\nNirmata, 高级软件工程师，印度班加罗尔。未注明薪资。\n\nDescope, 企业销售解决方案工程师，美国西海岸, $150,000-$175,000。\n\nFusionAuth, Staff 软件工程师，美国丹佛, $190,000-$230,000。\n\nWorkOS, ",
+      "en": "我维护 OpenJob。*2026 年 12 月 23 日，原生招聘板增长到 **274 家公司和 276 个职位*，前一天为 266 家公司和 268 个职位。\n\n新增的八家是 Aqua Security、Sonrai Security、Nirmata、Descope、FusionAuth、WorkOS、Logz.io 和 Better Stack, , 云安全、身份认证与可观测性平台，每家在收录前都已在雇主自己的招聘页面或官方职位列表上核对。你的智能体可以直接把这些职位当作结构化数据读取，而不是抓取网页。\n\n\n  \n  \n  职位列表\n\n\n\n\nAqua Security, 高级安全研究员，以色列拉马特甘。未注明薪资。\n\nSonrai Security, 销售工程师，远程（美国费城）。未注明薪资。\n\nNirmata, 高级软件工程师，印度班加罗尔。未注明薪资。\n\nDescope, 企业销售解决方案工程师，美国西海岸, $150,000-$175,000。\n\nFusionAuth, Staff 软件工程师，美国丹佛, $190,000-$230,000。\n\nWorkOS, ",
+      "score": 0.3984
+    },
+    {
+      "title": "Don't Just Learn a Technology. Learn How to Evolve with Technology.",
+      "url": "https://dev.to/sanjana_tailor_64c4fe1a61/dont-just-learn-a-technology-learn-how-to-evolve-with-technology-5e0n",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "The technology landscape is changing rapidly.\n\n\n\nNew frameworks, programming languages, development tools, and AI capabilities are transforming how we build software.\n\nFor years, developers focused on mastering programming languages and frameworks. While technical expertise remains important, there is another skill that matters just as much today: the ability to continuously learn and adapt.\n\nSo, what should developers focus on in this evolving technology landscape?\n\n\n  \n  \n  1. Think Beyond Wri",
+      "en": "The technology landscape is changing rapidly.\n\n\n\nNew frameworks, programming languages, development tools, and AI capabilities are transforming how we build software.\n\nFor years, developers focused on mastering programming languages and frameworks. While technical expertise remains important, there is another skill that matters just as much today: the ability to continuously learn and adapt.\n\nSo, what should developers focus on in this evolving technology landscape?\n\n\n  \n  \n  1. Think Beyond Wri",
+      "score": 0.3488
+    },
+    {
+      "title": "Freelance Hourly Rate vs. Salary: Why Unpaid Days Off Change the Math",
+      "url": "https://dev.to/salarycalculatortips/freelance-hourly-rate-vs-salary-why-unpaid-days-off-change-the-math-2glc",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Disclosure: I am affiliated with the free Salary Calculator linked in this post. I am sharing the method below because the same adjustment is useful whether or not you use that tool.\n\n\nComparing a freelance or contract hourly rate with a salaried job offer looks simple: multiply the hourly rate by 2,080 hours (40 hours a week for 52 weeks). That shortcut is fine for a first estimate, but it quietly assumes every weekday is paid.\n\nFor many contractors, that is not true. Holidays, vacation, sick d",
+      "en": "Disclosure: I am affiliated with the free Salary Calculator linked in this post. I am sharing the method below because the same adjustment is useful whether or not you use that tool.\n\n\nComparing a freelance or contract hourly rate with a salaried job offer looks simple: multiply the hourly rate by 2,080 hours (40 hours a week for 52 weeks). That shortcut is fine for a first estimate, but it quietly assumes every weekday is paid.\n\nFor many contractors, that is not true. Holidays, vacation, sick d",
+      "score": 0.3488
+    },
+    {
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
+      "en": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
+      "score": 0.4593
+    },
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://arxiv.org/abs/2612.39766v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+      "en": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+      "score": 0.4593
+    },
+    {
+      "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+      "url": "https://arxiv.org/abs/2612.39747v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its",
+      "en": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlowLyzer flow meter, also reported in concurrent work: when a flow direction holds a single packet, its",
+      "score": 0.4591
+    },
+    {
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodimen",
+      "en": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Harness, an open platform in which one harness turns a foundation model into a policy for any embodimen",
+      "score": 0.4591
+    },
+    {
+      "title": "vunokfertoas/codex-jailbreak",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "en": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "score": 0.6983
+    },
+    {
+      "title": "khang99kl/ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "en": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "score": 0.684
+    },
+    {
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "en": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "score": 0.6382
+    },
+    {
+      "title": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "en": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "score": 0.6223
+    }
+  ]
+}
