@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-27",
+  "weekly": true,
+  "range": "21/12 a 27/12",
+  "intro": {
+    "pt": "Os destaques de tecnologia da semana, reunidos em uma edição.",
+    "en": "This week's top tech stories, gathered in one edition."
+  },
+  "credits": "resumo compilado automaticamente por stdout",
+  "items": [
+    {
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "en": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "score": 0.8589
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Upload your agent logs to accelerate open-source LLM research",
+      "en": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 0.8548
+    },
+    {
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "en": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "score": 0.847
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 0.8256
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "en": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "score": 0.8203
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Open-source AI backers are organizing for a Washington fight",
+      "en": "Open-source AI backers are organizing for a Washington fight",
+      "score": 0.8169
+    },
+    {
+      "title": "cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "en": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "score": 0.8123
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "en": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 0.7994
+    },
+    {
+      "title": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 398 likes e 5666 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 398 likes e 5666 downloads.",
+      "score": 0.7957
+    },
+    {
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Judge bans Meta glasses in the Netherlands",
+      "en": "Judge bans Meta glasses in the Netherlands",
+      "score": 0.7842
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "en": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "score": 0.7781
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Tell HN: Claude Is Stopping My Everything",
+      "en": "Tell HN: Claude Is Stopping My Everything",
+      "score": 0.7713
+    }
+  ]
+}
