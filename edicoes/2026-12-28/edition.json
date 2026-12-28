@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-28",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Anthropic is stealing researchers' work and banning their accounts?",
+      "en": "Anthropic is stealing researchers' work and banning their accounts?",
+      "score": 0.8004
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "score": 0.766
+    },
+    {
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "en": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "score": 0.7053
+    },
+    {
+      "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 3047 likes e 55069 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 3047 likes e 55069 downloads.",
+      "score": 0.6
+    },
+    {
+      "title": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'automatic-speech-recognition', com 1054 likes e 0 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'automatic-speech-recognition', com 1054 likes e 0 downloads.",
+      "score": 0.4839
+    },
+    {
+      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+      "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+      "source": "The Register",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+      "en": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
+      "score": 0.4765
+    },
+    {
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-generation', com 509 likes e 148800 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-generation', com 509 likes e 148800 downloads.",
+      "score": 0.4719
+    },
+    {
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "I'm Exhausted",
+      "en": "I'm Exhausted",
+      "score": 0.7559
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Pulling up the ladder, locking down the future",
+      "en": "Pulling up the ladder, locking down the future",
+      "score": 0.7146
+    },
+    {
+      "title": "U.S. has launched military strike on Cuba",
+      "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "U.S. has launched military strike on Cuba",
+      "en": "U.S. has launched military strike on Cuba",
+      "score": 0.708
+    },
+    {
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Opus disagreed with my decisions changed my project and lied about it",
+      "en": "Opus disagreed with my decisions changed my project and lied about it",
+      "score": 0.5882
+    },
+    {
+      "title": "Timesheet for a construction site: 10-hour days and travel time",
+      "url": "https://dev.to/mdnexa/timesheet-for-a-construction-site-10-hour-days-and-travel-time-456",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "A construction timesheet is not a list of hours. It is the answer to one question: which hours were worked, on which site, at which rate. This guide gives the fields that matter, the cases that go wrong, and a record you can sign at the end of the shift.\n\n\n  \n  \n  What a construction timesheet must answer\n\n\nA payroll clerk or a client with a contract has about thirty seconds per person. The sheet has to answer four questions in that time:\n\n\n\nWho. Name and, if the crew is large, a worker number o",
+      "en": "A construction timesheet is not a list of hours. It is the answer to one question: which hours were worked, on which site, at which rate. This guide gives the fields that matter, the cases that go wrong, and a record you can sign at the end of the shift.\n\n\n  \n  \n  What a construction timesheet must answer\n\n\nA payroll clerk or a client with a contract has about thirty seconds per person. The sheet has to answer four questions in that time:\n\n\n\nWho. Name and, if the crew is large, a worker number o",
+      "score": 0.3494
+    },
+    {
+      "title": "Korea's January VAT return: what you cannot deduct, and the 3.3% to 2.2% change for freelancers",
+      "url": "https://dev.to/backpronote/koreas-january-vat-return-input-tax-you-cannot-deduct-and-33-22-for-freelancers-1fhi",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "In Korea, January has two tax deadlines that look unrelated but land on the same desk: the second-half VAT return for sole proprietors, due January 25, and the new withholding rate for freelancers, which changes on January 1.\n\nThe VAT date has no wiggle room. January 25, 2027 is a Monday, so the usual weekend extension does not apply. A general taxpayer files six months (July-December 2026); a simplified taxpayer (간이과세자) files the whole year.\n\nThe freelancer change is quieter: for personal servi",
+      "en": "In Korea, January has two tax deadlines that look unrelated but land on the same desk: the second-half VAT return for sole proprietors, due January 25, and the new withholding rate for freelancers, which changes on January 1.\n\nThe VAT date has no wiggle room. January 25, 2027 is a Monday, so the usual weekend extension does not apply. A general taxpayer files six months (July-December 2026); a simplified taxpayer (간이과세자) files the whole year.\n\nThe freelancer change is quieter: for personal servi",
+      "score": 0.3489
+    },
+    {
+      "title": "Tokyo, New York, Paris or London? What a 6-Night Winter Trip Actually Costs in 2027",
+      "url": "https://dev.to/backpronote/tokyo-new-york-paris-or-london-what-a-6-night-winter-trip-actually-costs-in-2027-1jec",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Affiliate disclosure: Some links in this post are affiliate links. If you book through them, I may earn a small commission at no extra cost to you. The numbers below are planning ranges from late December 2026, not live quotes, always check the live page before you pay.\n\n\nEvery January the same conversation starts. Flights for the year go on sale, and suddenly everyone has an opinion about which big city is worth a week in the cold. I pulled rough numbers for four cities that come up again and ",
+      "en": "Affiliate disclosure: Some links in this post are affiliate links. If you book through them, I may earn a small commission at no extra cost to you. The numbers below are planning ranges from late December 2026, not live quotes, always check the live page before you pay.\n\n\nEvery January the same conversation starts. Flights for the year go on sale, and suddenly everyone has an opinion about which big city is worth a week in the cold. I pulled rough numbers for four cities that come up again and ",
+      "score": 0.3471
+    },
+    {
+      "title": "You Can't Max All Six Stats",
+      "url": "https://dev.to/nicolas_vbgh/you-cant-max-all-six-stats-54gm",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Fast, cheap, good. Pick two.\n\nEvery developer knows that triangle. It usually shows up in a meeting, right before someone asks for all three.\n\nThen AI arrived, and for a minute I thought we were done with it. We're not. The triangle just grew three more corners.\n\n\n\nIf you've ever made a D&D character, you know the feeling. Six stats, a handful of points to spend, and never enough of them. You wanted strong, smart and charming. You end up strong, with the charisma of a wet boot.\n\nProjects are lik",
+      "en": "Fast, cheap, good. Pick two.\n\nEvery developer knows that triangle. It usually shows up in a meeting, right before someone asks for all three.\n\nThen AI arrived, and for a minute I thought we were done with it. We're not. The triangle just grew three more corners.\n\n\n\nIf you've ever made a D&D character, you know the feeling. Six stats, a handful of points to spend, and never enough of them. You wanted strong, smart and charming. You end up strong, with the charisma of a wet boot.\n\nProjects are lik",
+      "score": 0.3468
+    },
+    {
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing ",
+      "en": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these biases, and how does training change them? We audit 20 decision models for seven biases, comparing ",
+      "score": 0.2739
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candid",
+      "en": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candid",
+      "score": 0.2739
+    },
+    {
+      "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+      "url": "https://arxiv.org/abs/2612.41416v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six tas",
+      "en": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should restore the start, and edits to different objects should commute. We introduce VideoGEAR, which tests six algebraic laws (Identity, Idempotence, Inverse, Commutativity, Non-commutativity, and Last-write-wins) across six tas",
+      "score": 0.2737
+    },
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world",
+      "en": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that disrupt interactive generation. We introduce WorldShop, a training-free framework for in-rollout world",
+      "score": 0.224
+    },
+    {
+      "title": "brocketdesign/cat-cursor",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "en": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "score": 0.6063
+    },
+    {
+      "title": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "en": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "score": 0.5949
+    },
+    {
+      "title": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "en": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "score": 0.5554
+    },
+    {
+      "title": "imetn/homelab-os",
+      "url": "https://github.com/imetn/homelab-os",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "en": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "score": 0.5124
+    }
+  ]
+}
