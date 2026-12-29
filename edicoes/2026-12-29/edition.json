@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-29",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Time to DeClaude",
+      "en": "Time to DeClaude",
+      "score": 0.7514
+    },
+    {
+      "title": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-to-speech', com 548 likes e 11747 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-to-speech', com 548 likes e 11747 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "score": 0.5104
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Ask HN: Where did you move to from Claude Code",
+      "en": "Ask HN: Where did you move to from Claude Code",
+      "score": 0.4977
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "I'm canceling my Anthropic Max subscription",
+      "en": "I'm canceling my Anthropic Max subscription",
+      "score": 0.493
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "en": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "score": 0.4799
+    },
+    {
+      "title": "EUA ampliam controle sobre chips e equipamentos enviados à China",
+      "url": "https://olhardigital.com.br/2026/12/28/pro/eua-ampliam-controle-sobre-chips-e-equipamentos-enviados-a-china/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Projeto aprovado pelo Congresso estadunidense prevê rastreamento de processadores de IA, mais poder de fiscalização para parlamentares e restrições a fornecedores estrangeiros; Trump deixará texto virar lei sem assiná-lo\nO post EUA ampliam controle sobre chips e equipamentos enviados à China apareceu primeiro em Olhar Digital.",
+      "en": "Projeto aprovado pelo Congresso estadunidense prevê rastreamento de processadores de IA, mais poder de fiscalização para parlamentares e restrições a fornecedores estrangeiros; Trump deixará texto virar lei sem assiná-lo\nO post EUA ampliam controle sobre chips e equipamentos enviados à China apareceu primeiro em Olhar Digital.",
+      "score": 0.3983
+    },
+    {
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "en": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "score": 0.3949
+    },
+    {
+      "title": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativas",
+      "url": "https://canaltech.com.br/hardware/nada-de-novas-gpus-na-ces-2027-asus-recua-em-teaser-e-frustra-expectativas/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativasA CES 2027 começa em uma semana e existe uma expectativa por parte dos PC gamers por hardware de nova geração, principalmente placa de vídeo. A ASUS havia prometido GPUs novas no evento em um anúncio semanas atrás, mas essa mesma informação foi corrigida e o trecho prometendo chips gráficos de nova geração foi retirado.\nA ASUS tem em seu portfólio tanto placas GeForce quanto Radeon. Do lado da NVIDIA, existem rumores que ",
+      "en": "Nada de novas GPUs na CES 2027? ASUS recua em teaser e frustra expectativasA CES 2027 começa em uma semana e existe uma expectativa por parte dos PC gamers por hardware de nova geração, principalmente placa de vídeo. A ASUS havia prometido GPUs novas no evento em um anúncio semanas atrás, mas essa mesma informação foi corrigida e o trecho prometendo chips gráficos de nova geração foi retirado.\nA ASUS tem em seu portfólio tanto placas GeForce quanto Radeon. Do lado da NVIDIA, existem rumores que ",
+      "score": 0.3925
+    },
+    {
+      "title": "Monitor QHD: 10 modelos com alta resolução para comprar em 2027",
+      "url": "https://tecnoblog.net/guias/melhor-monitor-qhd/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Selecionamos os melhores monitores com resolução Quad HD para maior definição de imagem; veja modelos da Samsung, Dell, LG e mais marcas\nMonitor QHD: 10 modelos com alta resolução para comprar em 2027",
+      "en": "Selecionamos os melhores monitores com resolução Quad HD para maior definição de imagem; veja modelos da Samsung, Dell, LG e mais marcas\nMonitor QHD: 10 modelos com alta resolução para comprar em 2027",
+      "score": 0.3884
+    },
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+      "en": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+      "score": 0.3849
+    },
+    {
+      "title": "Start with the job, not the model: discovery for AI features",
+      "url": "https://dev.to/deshanranchhod/start-with-the-job-not-the-model-discovery-for-ai-features-4jjh",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Most AI feature ideas start the same way. Someone sees a demo, gets excited, and asks where we can put it. That is a fair question, but it is the wrong place to start. Good discovery for an AI feature starts where good discovery always starts: with a person, a task, and a problem worth solving.\n\nHere is how I approach it.\n\n\n  \n  \n  Find the job first\n\n\nBefore anyone mentions a model, I want to know what the user is trying to get done. What do they do today? Where do they slow down? What do they ",
+      "en": "Most AI feature ideas start the same way. Someone sees a demo, gets excited, and asks where we can put it. That is a fair question, but it is the wrong place to start. Good discovery for an AI feature starts where good discovery always starts: with a person, a task, and a problem worth solving.\n\nHere is how I approach it.\n\n\n  \n  \n  Find the job first\n\n\nBefore anyone mentions a model, I want to know what the user is trying to get done. What do they do today? Where do they slow down? What do they ",
+      "score": 0.3983
+    },
+    {
+      "title": "Verify EB-1A, O-1A, and EB-2 NIW Independent Citations & Peer-Review Evidence Without an ORCID iD (Open API)",
+      "url": "https://dev.to/frontierresearch/verify-eb-1a-o-1a-and-eb-2-niw-independent-citations-peer-review-evidence-without-an-orcid-id-1jh5",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Many engineers, postdocs, and immigration paralegals preparing EB-1A, O-1A, or EB-2 NIW petitions hit the same two evidence walls:\n\n\n\nRaw Google Scholar counts include self-citations and co-author citations. In our review of 985 USCIS Administrative Appeals Office (AAO) decisions from 2026, petitions repeatedly failed Final Merits review when citation exhibits did not separate independent citing authors from the petitioner and past collaborators, or failed to benchmark citation totals against pe",
+      "en": "Many engineers, postdocs, and immigration paralegals preparing EB-1A, O-1A, or EB-2 NIW petitions hit the same two evidence walls:\n\n\n\nRaw Google Scholar counts include self-citations and co-author citations. In our review of 985 USCIS Administrative Appeals Office (AAO) decisions from 2026, petitions repeatedly failed Final Merits review when citation exhibits did not separate independent citing authors from the petitioner and past collaborators, or failed to benchmark citation totals against pe",
+      "score": 0.3981
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "en": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "score": 0.3969
+    },
+    {
+      "title": "254 remote job posts that name a place. Most never say if you have to live there",
+      "url": "https://dev.to/wjewell3/254-remote-job-posts-that-name-a-place-most-never-say-if-you-have-to-live-there-edd",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "A job is marked remote. The location box says \"Austin, TX\". Can you apply from Ohio?\n\nI keep a dataset of open jobs read from employers' own career pages, and my code answered that question with a flat no. It treated the location box as a rule. Then I checked it against the postings themselves, and it was wrong often enough that I rewrote it.\n\n\n  \n  \n  What 254 postings actually say\n\n\nThe sample is one posting each from 254 employers, picked at random from the 718 employers on Greenhouse, Lever ",
+      "en": "A job is marked remote. The location box says \"Austin, TX\". Can you apply from Ohio?\n\nI keep a dataset of open jobs read from employers' own career pages, and my code answered that question with a flat no. It treated the location box as a rule. Then I checked it against the postings themselves, and it was wrong often enough that I rewrote it.\n\n\n  \n  \n  What 254 postings actually say\n\n\nThe sample is one posting each from 254 employers, picked at random from the 718 employers on Greenhouse, Lever ",
+      "score": 0.3969
+    },
+    {
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "url": "https://arxiv.org/abs/2612.41453v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightweight monitor scores each decision without decoding and calls a frozen responder only when needed. Eac",
+      "en": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightweight monitor scores each decision without decoding and calls a frozen responder only when needed. Eac",
+      "score": 0.2192
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is ",
+      "en": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language integration, how closely the language model and video generator work together. Arguing that language is ",
+      "score": 0.2192
+    },
+    {
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "url": "https://arxiv.org/abs/2612.41421v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy le",
+      "en": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy le",
+      "score": 0.219
+    },
+    {
+      "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.41420v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+      "en": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimension-free anytime rate is $(\\log t)/t$ for both deterministic and stochastic subgradients.",
+      "score": 0.119
+    },
+    {
+      "title": "Revealer-team/Terminus",
+      "url": "https://github.com/Revealer-team/Terminus",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Revealer-team/Terminus",
+      "en": "Revealer-team/Terminus",
+      "score": 0.0671
+    }
+  ]
+}
