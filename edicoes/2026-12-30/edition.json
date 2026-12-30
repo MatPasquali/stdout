@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-30",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "GFlow for AI Agents, a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "en": "GFlow for AI Agents, a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "score": 0.8613
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "score": 0.7516
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Unauthorized exfiltration from a testing environment",
+      "en": "Unauthorized exfiltration from a testing environment",
+      "score": 0.7496
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "en": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "score": 0.7131
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Removing a fraud prevention test from Claude",
+      "en": "Removing a fraud prevention test from Claude",
+      "score": 0.6966
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Check if Claude Desktop's hidden device check ran on your computer",
+      "en": "Check if Claude Desktop's hidden device check ran on your computer",
+      "score": 0.6902
+    },
+    {
+      "title": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'any-to-any', com 654 likes e 702 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'any-to-any', com 654 likes e 702 downloads.",
+      "score": 0.6196
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "A 26-year-old glibc bug that gives you root without a password",
+      "en": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 0.7434
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Linux man-pages are no longer maintained due to lack of funding",
+      "en": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 0.7306
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "US launches airstrikes on Cuba",
+      "en": "US launches airstrikes on Cuba",
+      "score": 0.7176
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Europe's Electricity, Live",
+      "en": "Europe's Electricity, Live",
+      "score": 0.7077
+    },
+    {
+      "title": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "source": "MIT Tech Review",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+      "en": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+      "score": 0.4348
+    },
+    {
+      "title": "From Building Projects to Building Real Products: My Journey as a Product Engineer",
+      "url": "https://dev.to/abhishekgoyal007/from-building-projects-to-building-real-products-my-journey-as-a-product-engineer-hn5",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Hey DEV community! 👋\n\nI'm Abhishek, a Product Engineer at Lamatic.ai, and I wanted to start sharing more of my engineering journey here.\n\nOver the past few years, I've spent a lot of time building things, breaking things, debugging things, and learning how software actually comes together.\n\nHere's a little about my journey so far:\n\n💻 Building products\n\nCurrently working at Lamatic.ai, an Agentic AI development platform, where I build full-stack product features and work on real-world AI applicat",
+      "en": "Hey DEV community! 👋\n\nI'm Abhishek, a Product Engineer at Lamatic.ai, and I wanted to start sharing more of my engineering journey here.\n\nOver the past few years, I've spent a lot of time building things, breaking things, debugging things, and learning how software actually comes together.\n\nHere's a little about my journey so far:\n\n💻 Building products\n\nCurrently working at Lamatic.ai, an Agentic AI development platform, where I build full-stack product features and work on real-world AI applicat",
+      "score": 0.3992
+    },
+    {
+      "title": "Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox",
+      "url": "https://olhardigital.com.br/2026/12/30/pro/retrospectiva-microsoft-2026/",
+      "source": "Olhar Digital",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Empresa perdeu a exclusividade sobre os modelos da parceira, lançou IAs próprias e cortou 4,8 mil vagas; receita do Azure superou US$ 100 bilhões\nO post Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox apareceu primeiro em Olhar Digital.",
+      "en": "Empresa perdeu a exclusividade sobre os modelos da parceira, lançou IAs próprias e cortou 4,8 mil vagas; receita do Azure superou US$ 100 bilhões\nO post Pelo Retrovisor 2026: Microsoft refaz acordo com OpenAI e reestrutura o Xbox apareceu primeiro em Olhar Digital.",
+      "score": 0.3953
+    },
+    {
+      "title": "Day 1/30: How to Start Any SQL Interview Question",
+      "url": "https://dev.to/dataailab/day-130-how-to-start-any-sql-interview-question-2kjh",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "By the Data & AI Lab team · 30 Days to Data Analyst Interview Ready · Day 1 of 30 (free)\n\nWelcome to Day 1. Over the next 30 days we work through the skills that come up in Data Analyst interviews: SQL, Python, Excel, statistics, product metrics, dashboards, AI-assisted analysis, case questions and behavioral questions. Days 1 to 10 are free. Today is about the step that happens before any SQL is written.\n\n\n  \n  \n  The concept: answer the question before you answer with SQL\n\n\nIn a live SQL round",
+      "en": "By the Data & AI Lab team · 30 Days to Data Analyst Interview Ready · Day 1 of 30 (free)\n\nWelcome to Day 1. Over the next 30 days we work through the skills that come up in Data Analyst interviews: SQL, Python, Excel, statistics, product metrics, dashboards, AI-assisted analysis, case questions and behavioral questions. Days 1 to 10 are free. Today is about the step that happens before any SQL is written.\n\n\n  \n  \n  The concept: answer the question before you answer with SQL\n\n\nIn a live SQL round",
+      "score": 0.3495
+    },
+    {
+      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+      "url": "https://arxiv.org/abs/2612.47186v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped wit",
+      "en": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped wit",
+      "score": 0.458
+    },
+    {
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "https://arxiv.org/abs/2612.47169v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL ",
+      "en": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL ",
+      "score": 0.4578
+    },
+    {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt",
+      "en": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt",
+      "score": 0.4578
+    },
+    {
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "https://arxiv.org/abs/2612.47157v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe",
+      "en": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe",
+      "score": 0.4577
+    },
+    {
+      "title": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "score": 0.689
+    },
+    {
+      "title": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "en": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "score": 0.6774
+    },
+    {
+      "title": "AgentlyLabs/OpenFactory",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "en": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "score": 0.5776
+    },
+    {
+      "title": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "en": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "score": 0.5678
+    }
+  ]
+}
