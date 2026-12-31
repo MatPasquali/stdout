@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-31",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "en": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "score": 0.8545
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "ChatGPT Desktop uploads local code with training and analytics off",
+      "en": "ChatGPT Desktop uploads local code with training and analytics off",
+      "score": 0.8209
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Ladybird is now available for Windows",
+      "en": "Ladybird is now available for Windows",
+      "score": 0.8035
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "How LLMs work, an intuitive and visual guide",
+      "en": "How LLMs work, an intuitive and visual guide",
+      "score": 0.7944
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "ia",
+      "pt": "Claude Sift Beacon Evidence",
+      "en": "Claude Sift Beacon Evidence",
+      "score": 0.7815
+    },
+    {
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 5727 likes e 268634 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 5727 likes e 268634 downloads.",
+      "score": 0.6
+    },
+    {
+      "title": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 5439 likes e 50615288 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 5439 likes e 50615288 downloads.",
+      "score": 0.547
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Ask HN: Best short but information dense books?",
+      "en": "Ask HN: Best short but information dense books?",
+      "score": 0.6905
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "en": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "score": 0.6625
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "The Mind of a DeepSeek Engineer",
+      "en": "The Mind of a DeepSeek Engineer",
+      "score": 0.6504
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Claymation with Three.js",
+      "en": "Claymation with Three.js",
+      "score": 0.6493
+    },
+    {
+      "title": "Melhor monitor Dell: 10 modelos para comprar em 2027",
+      "url": "https://tecnoblog.net/guias/melhor-monitor-dell/",
+      "source": "Tecnoblog",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "De QD-OLED de 240 Hz a painéis IPS Black com Thunderbolt 4, veja quais monitores Dell valem a pena para jogos, produtividade e home office\nMelhor monitor Dell: 10 modelos para comprar em 2027",
+      "en": "De QD-OLED de 240 Hz a painéis IPS Black com Thunderbolt 4, veja quais monitores Dell valem a pena para jogos, produtividade e home office\nMelhor monitor Dell: 10 modelos para comprar em 2027",
+      "score": 0.3912
+    },
+    {
+      "title": "I never believed in portfolios. Then I saw a clay frog.",
+      "url": "https://dev.to/supriya-kotturu/i-never-believed-in-portfolios-then-i-saw-a-clay-frog-fml",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "This is about a clay frog, but it starts with me failing to watch TV.\n\nIt was one of those nights after Christmas. The semester was over and I was finally free, so I put on the new season of Stick. It's a good comfort show, like Ted Lasso.\n\nIt didn't feel relaxing. I felt like I was wasting time by taking a break.\n\nI overthink a LOT, and that night I had plenty to pick from. My resume wasn't getting shortlisted. The rules around immigration and sponsorship keep changing. I'd been applying to so ",
+      "en": "This is about a clay frog, but it starts with me failing to watch TV.\n\nIt was one of those nights after Christmas. The semester was over and I was finally free, so I put on the new season of Stick. It's a good comfort show, like Ted Lasso.\n\nIt didn't feel relaxing. I felt like I was wasting time by taking a break.\n\nI overthink a LOT, and that night I had plenty to pick from. My resume wasn't getting shortlisted. The rules around immigration and sponsorship keep changing. I'd been applying to so ",
+      "score": 0.3495
+    },
+    {
+      "title": "Shopify CEO Tobi Lütke on Working and Learning With AI",
+      "url": "https://dev.to/blakelabs/shopify-ceo-tobi-lutke-on-working-and-learning-with-ai-4e97",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Shopify CEO: This Is Your Edge Against AI\n\nThe Knowledge Project Podcast · 191.4K views · uploaded about 3 months ago\n\nShopify CEO Tobi Lütke says very few people at Shopify still write code by hand, although writing it by hand still counts for the hardest parts of the work. In his conversation with Shane Parrish, he says knowing what good work looks like is what gives people an edge as AI takes on more tasks. He explains what that means for programmers in our summary of his interview on The Kno",
+      "en": "Shopify CEO: This Is Your Edge Against AI\n\nThe Knowledge Project Podcast · 191.4K views · uploaded about 3 months ago\n\nShopify CEO Tobi Lütke says very few people at Shopify still write code by hand, although writing it by hand still counts for the hardest parts of the work. In his conversation with Shane Parrish, he says knowing what good work looks like is what gives people an edge as AI takes on more tasks. He explains what that means for programmers in our summary of his interview on The Kno",
+      "score": 0.3494
+    },
+    {
+      "title": "Day 2/30: JOINs, and How a Join Can Inflate Your Numbers",
+      "url": "https://dev.to/dataailab/day-230-joins-and-how-a-join-can-inflate-your-numbers-2018",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "By the Data & AI Lab team · 30 Days to Data Analyst Interview Ready · Day 2 of 30 (free)\n\nYesterday we started every question by clarifying the definition. Today we look at JOINs, one of the most common SQL topics in Data Analyst interviews, and at a mistake that produces a number that looks reasonable but is wrong: a join that duplicates rows.\n\n\n  \n  \n  The concept: a join matches rows, and matching can multiply rows\n\n\nA join combines rows from two tables using a condition, usually a key such a",
+      "en": "By the Data & AI Lab team · 30 Days to Data Analyst Interview Ready · Day 2 of 30 (free)\n\nYesterday we started every question by clarifying the definition. Today we look at JOINs, one of the most common SQL topics in Data Analyst interviews, and at a mistake that produces a number that looks reasonable but is wrong: a join that duplicates rows.\n\n\n  \n  \n  The concept: a join matches rows, and matching can multiply rows\n\n\nA join combines rows from two tables using a condition, usually a key such a",
+      "score": 0.3491
+    },
+    {
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "url": "https://arxiv.org/abs/2612.49156v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA ada",
+      "en": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA ada",
+      "score": 0.4574
+    },
+    {
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "url": "https://arxiv.org/abs/2612.49149v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron sce",
+      "en": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neural representation. To study this at scale, we fit 12,491 Tri-MipRF models to real-world Objectron sce",
+      "score": 0.4573
+    },
+    {
+      "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+      "url": "https://arxiv.org/abs/2612.49145v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all p",
+      "en": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state of the atmosphere four times through the same few blocks: two Transformer blocks that connect all p",
+      "score": 0.4573
+    },
+    {
+      "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+      "url": "https://arxiv.org/abs/2612.49125v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2,",
+      "en": "Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation took hundreds of GPU-hours and still left 12% of the instances unresolved. We present FocusBranch 2,",
+      "score": 0.4572
+    },
+    {
+      "title": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Endless honeypot maze for AI attack agents",
+      "en": "Endless honeypot maze for AI attack agents",
+      "score": 0.7096
+    },
+    {
+      "title": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "en": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "score": 0.6171
+    },
+    {
+      "title": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "en": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "score": 0.5893
+    },
+    {
+      "title": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "An anime character built from code in Clay Engine",
+      "en": "An anime character built from code in Clay Engine",
+      "score": 0.499
+    }
+  ]
+}
