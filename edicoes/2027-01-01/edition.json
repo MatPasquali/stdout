@@ -1,0 +1,236 @@
+{
+  "date": "2027-01-01",
+  "credits": "redação Groq (llama-3.3-70b-versatile)",
+  "items": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "River-1-Base: 2.66T-parameter open-weight model",
+      "en": "River-1-Base: 2.66T-parameter open-weight model",
+      "score": 0.7969
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "score": 0.7647
+    },
+    {
+      "title": "AffPapa/Kaban",
+      "url": "https://github.com/AffPapa/Kaban",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "Kaban: Browser & Workspace, a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "en": "Kaban: Browser & Workspace, a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "score": 0.7407
+    },
+    {
+      "title": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-to-video', com 18397 likes e 3978334 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-to-video', com 18397 likes e 3978334 downloads.",
+      "score": 0.55
+    },
+    {
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1471 likes e 28564 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'image-text-to-text', com 1471 likes e 28564 downloads.",
+      "score": 0.4714
+    },
+    {
+      "title": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "source": "Hugging Face",
+      "kind": "model",
+      "category": "ia",
+      "pt": "Modelo no Hugging Face para a tarefa 'text-to-video', com 720 likes e 3198 downloads.",
+      "en": "Modelo no Hugging Face para a tarefa 'text-to-video', com 720 likes e 3198 downloads.",
+      "score": 0.4351
+    },
+    {
+      "title": "O que o Muse pode fazer pelo WhatsApp?",
+      "url": "https://canaltech.com.br/inteligencia-artificial/o-que-muse-pode-fazer-whatsapp/",
+      "source": "Canaltech",
+      "kind": "news",
+      "category": "ia",
+      "pt": "O que o Muse pode fazer pelo WhatsApp?Já imaginou ter um assistente de inteligência artificial na sua lista de contatos, pronto para ajudar a organizar a agenda, encontrar ofertas ou lembrar você de compromissos? Esse é o papel do Muse, o agente pessoal de IA da Meta, que também funciona pelo WhatsApp.\nDesenvolvido com o modelo Muse Spark, o assistente foi criado para ir além das respostas a perguntas. Ele consegue organizar tarefas, transformar objetivos em planos de ação, pesquisar produtos e ",
+      "en": "O que o Muse pode fazer pelo WhatsApp?Já imaginou ter um assistente de inteligência artificial na sua lista de contatos, pronto para ajudar a organizar a agenda, encontrar ofertas ou lembrar você de compromissos? Esse é o papel do Muse, o agente pessoal de IA da Meta, que também funciona pelo WhatsApp.\nDesenvolvido com o modelo Muse Spark, o assistente foi criado para ir além das respostas a perguntas. Ele consegue organizar tarefas, transformar objetivos em planos de ação, pesquisar produtos e ",
+      "score": 0.3913
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Grok 5",
+      "en": "Grok 5",
+      "score": 0.7604
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "source": "Hacker News",
+      "kind": "news",
+      "category": "industria",
+      "pt": "The Last Shelf, A Project to Decentralize Anna's Archive",
+      "en": "The Last Shelf, A Project to Decentralize Anna's Archive",
+      "score": 0.7439
+    },
+    {
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "en": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+      "score": 0.3985
+    },
+    {
+      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+      "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+      "source": "The Register",
+      "kind": "news",
+      "category": "industria",
+      "pt": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+      "en": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+      "score": 0.3957
+    },
+    {
+      "title": "AI Can Generate Code. But Can It Prove a Developer's Engineering Skills?",
+      "url": "https://dev.to/pynyx_official/ai-can-generate-code-but-can-it-prove-a-developers-engineering-skills-38j8",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "AI Can Generate Code. But Can It Prove a Developer's Engineering Skills?\n\n\nAs artificial intelligence changes software development, the way we learn, build and evaluate technical talent needs to change with it.\n\nA developer opens an AI coding assistant.\n\nWithin seconds, a function is generated. A few prompts later, an API is ready. An error that might once have taken an hour to debug now has a suggested solution.\n\nSoftware development is changing. There is no point pretending otherwise.\n\nAI tool",
+      "en": "AI Can Generate Code. But Can It Prove a Developer's Engineering Skills?\n\n\nAs artificial intelligence changes software development, the way we learn, build and evaluate technical talent needs to change with it.\n\nA developer opens an AI coding assistant.\n\nWithin seconds, a function is generated. A few prompts later, an API is ready. An error that might once have taken an hour to debug now has a suggested solution.\n\nSoftware development is changing. There is no point pretending otherwise.\n\nAI tool",
+      "score": 0.3987
+    },
+    {
+      "title": "My 2027 goal: earn my first real dollar from software I built — and report it honestly",
+      "url": "https://dev.to/ryanowlops/my-2027-goal-earn-my-first-real-dollar-from-software-i-built-and-report-it-honestly-5a8p",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "This is a submission for the DEV New Year Challenge.\n\nIn 2026 I built a lot, and earned $0 from it. That is the honest starting point for 2027.\n\n\n  \n  \n  The scoreboard\n\n\n\n\n\nMetric\nNow\nTarget\n\n\n\n\nMoney actually received\n$0\nFirst real dollar\n\n\nMoney spent chasing it\n$0\n$0\n\n\n\n\nPending is not income. A proposal sent, a bounty claimed, or a \"we'll pay you\" is not money received, and I won't report it as if it were.\n\n\n  \n  \n  Lessons from building without earning\n\n\n\nAn install-layout smoke test catc",
+      "en": "This is a submission for the DEV New Year Challenge.\n\nIn 2026 I built a lot, and earned $0 from it. That is the honest starting point for 2027.\n\n\n  \n  \n  The scoreboard\n\n\n\n\n\nMetric\nNow\nTarget\n\n\n\n\nMoney actually received\n$0\nFirst real dollar\n\n\nMoney spent chasing it\n$0\n$0\n\n\n\n\nPending is not income. A proposal sent, a bounty claimed, or a \"we'll pay you\" is not money received, and I won't report it as if it were.\n\n\n  \n  \n  Lessons from building without earning\n\n\n\nAn install-layout smoke test catc",
+      "score": 0.3495
+    },
+    {
+      "title": "Boris Cherny on What Happens When AI Writes the Code",
+      "url": "https://dev.to/blakelabs/boris-cherny-on-what-happens-when-ai-writes-the-code-4p7i",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "Head of Claude Code: What happens after coding is solved | Boris Cherny\n\nLenny's Podcast · 585.7K views · uploaded about 10 months ago\n\nBoris Cherny, who leads Claude Code at Anthropic, says Claude Code writes all of his code now and that he sends off many pull requests a day, meaning changes ready for review. He hasn't edited a line by hand since November, He talks about this and about where programming is going in this summary of his Lenny's Podcast interview.\n\n\n  \n  \n  How Claude Code caught ",
+      "en": "Head of Claude Code: What happens after coding is solved | Boris Cherny\n\nLenny's Podcast · 585.7K views · uploaded about 10 months ago\n\nBoris Cherny, who leads Claude Code at Anthropic, says Claude Code writes all of his code now and that he sends off many pull requests a day, meaning changes ready for review. He hasn't edited a line by hand since November, He talks about this and about where programming is going in this summary of his Lenny's Podcast interview.\n\n\n  \n  \n  How Claude Code caught ",
+      "score": 0.3492
+    },
+    {
+      "title": "VFX Course in Delhi: Skills, Career Opportunities and Everything Beginners Should Know",
+      "url": "https://dev.to/akshita_1501/vfx-course-in-delhi-skills-career-opportunities-and-everything-beginners-should-know-2802",
+      "source": "dev.to · carreira",
+      "kind": "news",
+      "category": "trabalho",
+      "pt": "The world of films, web series, advertisements and video games is changing rapidly with the development of digital technology. Today, visual effects are an important part of modern entertainment. From creating imaginary worlds to adding realistic explosions and magical effects, VFX artists help transform creative ideas into impressive visual experiences.\n\nFor students who enjoy creativity, technology and visual storytelling, learning visual effects can be an exciting career choice. Enrolling in ",
+      "en": "The world of films, web series, advertisements and video games is changing rapidly with the development of digital technology. Today, visual effects are an important part of modern entertainment. From creating imaginary worlds to adding realistic explosions and magical effects, VFX artists help transform creative ideas into impressive visual experiences.\n\nFor students who enjoy creativity, technology and visual storytelling, learning visual effects can be an exciting career choice. Enrolling in ",
+      "score": 0.3491
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditio",
+      "en": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditio",
+      "score": 0.4572
+    },
+    {
+      "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+      "url": "https://arxiv.org/abs/2612.51148v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware",
+      "en": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, can generalize to larger system sizes that lie beyond the capacity of present-day computing hardware",
+      "score": 0.4571
+    },
+    {
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "url": "https://arxiv.org/abs/2612.51139v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out ",
+      "en": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out ",
+      "score": 0.457
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "https://arxiv.org/abs/2612.51122v1",
+      "source": "arXiv",
+      "kind": "paper",
+      "category": "papers",
+      "pt": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across f",
+      "en": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across f",
+      "score": 0.4568
+    },
+    {
+      "title": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "en": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "score": 0.6845
+    },
+    {
+      "title": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "en": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "score": 0.684
+    },
+    {
+      "title": "34306/jinsb",
+      "url": "https://github.com/34306/jinsb",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "a random injection tool for sb and apps",
+      "en": "a random injection tool for sb and apps",
+      "score": 0.6488
+    },
+    {
+      "title": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade",
+      "source": "GitHub",
+      "kind": "project",
+      "category": "projetos",
+      "pt": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "en": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "score": 0.5821
+    }
+  ]
+}
